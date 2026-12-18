@@ -21,8 +21,13 @@ hash = "a1a66b3343b5fa32be1d2cd1926010d46d3b79b21285da7e3a36fa54105f118b"
 preserve = true
 
 [[files]]
-file = "config/easymagic-client.toml"
+file = "config/easymagic-client-1.toml.bak"
 hash = "17d251d376b84d983cbc7743b12889d2207f8e98042e55b751386d8be887beb7"
+preserve = true
+
+[[files]]
+file = "config/easymagic-client.toml"
+hash = "18c964a704804f38876bb1cd4bba38b5f5c64487458b0ba1baf4b26730d195b3"
 preserve = true
 
 [[files]]
@@ -47,7 +52,7 @@ preserve = true
 
 [[files]]
 file = "config/immediatelyfast.json"
-hash = "351554b5d847acfb0dcdd05a93b5b93f27035178bcbde4d5193b4dc5a5a2f11b"
+hash = "671c439b0f2930638a6558cff571a00af34a9de32f126378befbdca67be28649"
 preserve = true
 
 [[files]]
@@ -67,7 +72,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "ef8ea1bd5c255c1b8101d7c95098ae9647ba48d69813294f7052600a56f46b18"
+hash = "063a954af85dd17acbf693ebbb43edb6e7f0ebd73f9b3ef26180f21ae4671ca3"
 preserve = true
 
 [[files]]
@@ -205,17 +210,17 @@ preserve = true
 
 [[files]]
 file = "config/sound_physics_remastered/occlusion.properties"
-hash = "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb"
+hash = "a6f7a174be123693c1fd2be422dfa766af600a556c3f1497edc564fb4dc443b0"
 preserve = true
 
 [[files]]
 file = "config/sound_physics_remastered/reflectivity.properties"
-hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
+hash = "f9213f0d62f7e20a850ad812b5ccfbfbde3925426bba557e79e8979f98242e8e"
 preserve = true
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "25b097642214c4e8eadb5e715eeecf50d8dc420928e3e164767daaae239764e1"
+hash = "b83b9fddfa8d20cc335c07471bcd23e9037d48e46fabcfad72c885a34ffa7e8b"
 preserve = true
 
 [[files]]
@@ -362,8 +367,8 @@ hash = "0983736b10134f1204b6e528ef951d6ddd4031ee6f548095d5ea2e20591b6563"
 metafile = true
 
 [[files]]
-file = "mods/distanthorizonstweaks-1.2.0.jar"
-hash = "08a07fef9594d2ed4bab2468a9457ddb33e046e79cba486a2bf7a49a104d0066"
+file = "mods/distanthorizonstweaks-1.3.0.jar"
+hash = "cde34432645405c92124f6bb55a62b88278975f3aca291b5f0f1e47a91a2333e"
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
@@ -371,8 +376,8 @@ hash = "2b2d4a5b806240e7cee36dd326a234a3d2c9a4494f661adcbd9a50ef92306149"
 metafile = true
 
 [[files]]
-file = "mods/dynamicweather-3.44.2.jar"
-hash = "b325b610a72e71b8ac38df0019545b8bc9230d4a5537a75a655570b954d07f8d"
+file = "mods/dynamicweather-3.46.0.jar"
+hash = "7131a5d3b60eb17afd61cf88a3e785c70a63d678bed411de40af06b3a7090955"
 
 [[files]]
 file = "mods/easy-anvils.pw.toml"
@@ -405,8 +410,8 @@ hash = "b384568b33964bebad8956e28064c1475cedea52bdd2fdc5171e82788fee47b2"
 metafile = true
 
 [[files]]
-file = "mods/ilikevanillatweaks-1.22.1.jar"
-hash = "dea3b287aa802a1586866c28345a8c6e32fba3b6b9a212db8ab073b8f54abb39"
+file = "mods/ilikevanillatweaks-1.22.3.jar"
+hash = "b81a6cf62a9b470e151c2b7b32e7c886c13bc4d03fc1a6fab60db2646f6d67fa"
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
@@ -539,7 +544,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "56db2cafd317f1297f5c35e9464f3edbf56eddd24c1277076ed0cf4e143202f0"
+hash = "91a90c2d223fe5b9813e961afc493bd0c5628d7293fa6a900ed68d12974eca3b"
 preserve = true
 
 [[files]]
@@ -566,7 +571,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/I Like Vanilla v1.5.0b.zip.txt"
-hash = "44c0e91f44b18bd4f6e5278317fa04b4956ead5d8e6c4d5f4f127f4926441dfa"
+hash = "ed3a92d8e6d38f5659c516c70753c2ff7968086e17be034286fbedec1bb52bf8"
 preserve = true
 
 [[files]]
