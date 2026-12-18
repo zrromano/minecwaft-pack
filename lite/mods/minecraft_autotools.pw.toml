@@ -1,0 +1,13 @@
+name = "AutoTools"
+filename = "autotools-neoforge-3.4.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zgVJyCgK/versions/xHMy4pOZ/autotools-neoforge-3.4.3.jar"
+hash-format = "sha512"
+hash = "cc3d906e5b291cf20060b70fd9d0fad879bd255b38c13ecd8a1b3d0511d885a2d9a8288f754b171c69bce81b626229d919673edc8967bcaf94758063574337a9"
+
+[update]
+[update.modrinth]
+mod-id = "zgVJyCgK"
+version = "xHMy4pOZ"

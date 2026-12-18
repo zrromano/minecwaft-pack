@@ -1,0 +1,13 @@
+name = "Just Hammers"
+filename = "just-hammers-neoforge-26.4.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/edU0NbZZ/versions/Nd3PxUqn/just-hammers-neoforge-26.4.0.1.jar"
+hash-format = "sha512"
+hash = "21a8ad13dea72e522bae02beaf44c46c1b93cc9977440e39b0ae40a8a3e29ec23b7ccbc8c75f95cc18ec2bae5d0f21737f9079ab9606f6ffbb0c088ce01c4815"
+
+[update]
+[update.modrinth]
+mod-id = "edU0NbZZ"
+version = "Nd3PxUqn"

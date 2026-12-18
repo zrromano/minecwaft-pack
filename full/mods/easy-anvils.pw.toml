@@ -1,0 +1,13 @@
+name = "Easy Anvils"
+filename = "easyanvils-v26.4.0-mc26.4.x+neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OZBR5JT5/versions/8kSnEIvC/easyanvils-v26.4.0-mc26.4.x%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "b90e35dc178a89c2867678ffa7dbb24c17a6dfdd3f9f08db67169fc1fa7c1b4d1f7168f9bd9d913974c4390b4823307a9a1d408ac163c1d28b06ee0815b0849d"
+
+[update]
+[update.modrinth]
+mod-id = "OZBR5JT5"
+version = "8kSnEIvC"

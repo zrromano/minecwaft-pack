@@ -1,0 +1,13 @@
+name = "Better Tulips"
+filename = "Better Tulips.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5cMhyGYI/versions/NHu769V6/tulips.zip"
+hash-format = "sha512"
+hash = "c8997295405415617881e4a0136a05e50f12283cb0b6297642fb9fe37e61211567b6ea1241acfd075b4b11a58add94fecc0b7213a53a603db226070bdbf22c2a"
+
+[update]
+[update.modrinth]
+mod-id = "5cMhyGYI"
+version = "NHu769V6"

@@ -1,0 +1,13 @@
+name = "MezzConfigGUI"
+filename = "mezz_config_gui-26.4-neoforge-mc26.4-0.6.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BOHUKqOz/versions/Zmh6PFY9/mezz_config_gui-26.4-neoforge-mc26.4-0.6.6.jar"
+hash-format = "sha512"
+hash = "64f623347b81151147e388cd3db7c727af2dacbe15cfcb14e934014f4ae561d095c67af136758fddde4881f0baa547f9ad8a84e1b578a85cc18bad8055a92314"
+
+[update]
+[update.modrinth]
+mod-id = "BOHUKqOz"
+version = "Zmh6PFY9"

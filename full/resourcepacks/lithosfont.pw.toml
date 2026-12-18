@@ -1,0 +1,13 @@
+name = "Lithos:Font"
+filename = "Lithos-Font for 1.20x.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5fBdjp8I/versions/MSP6g9O4/Lithos-Font%20for%201.20x.zip"
+hash-format = "sha512"
+hash = "58ace08be20196eb98d097ed51e6e14a8cf87fd31a1d019b728b47940e124a83f23d602061b07e1072010e2d2462cb3478a9b261b68bc64fa633a2375bb8f390"
+
+[update]
+[update.modrinth]
+mod-id = "5fBdjp8I"
+version = "MSP6g9O4"

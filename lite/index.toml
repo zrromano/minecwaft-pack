@@ -1,0 +1,547 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/DistantHorizons.toml"
+hash = "d7ed40dc438db0aca7c5927b2b7ad8a3ec6361755f2c1efd60b7f8299ae819c5"
+preserve = true
+
+[[files]]
+file = "config/autotools/general.json"
+hash = "b180630f55a00b5f28ff89cfddd16bdb99c62eaf0840d6e5be7214c1c7f4a587"
+preserve = true
+
+[[files]]
+file = "config/autotools/lists.json"
+hash = "f34ed7fb03b9b0613d1e36fc84797451799d89a59bfe8081cd37e16a058905f2"
+preserve = true
+
+[[files]]
+file = "config/easyanvils-client.toml"
+hash = "a1a66b3343b5fa32be1d2cd1926010d46d3b79b21285da7e3a36fa54105f118b"
+preserve = true
+
+[[files]]
+file = "config/easymagic-client.toml"
+hash = "17d251d376b84d983cbc7743b12889d2207f8e98042e55b751386d8be887beb7"
+preserve = true
+
+[[files]]
+file = "config/entityculling.json"
+hash = "5368bf3fba6012619b8478c510f1537150647fb49521ccb6f3a96c93f959c79c"
+preserve = true
+
+[[files]]
+file = "config/extremesoundmuffler-client.toml"
+hash = "62120e26baa5610f5a8f19727bd92252ed9dc9a6d1e19471eb96cee6c6d55095"
+preserve = true
+
+[[files]]
+file = "config/ferritecore-mixin.toml"
+hash = "f5659957a2583f18c9c45c2053e3c3c84022499555c30ed54fa4d36e7bca3ad5"
+preserve = true
+
+[[files]]
+file = "config/fml.toml"
+hash = "2a9ee72f1806b1ca97a171b4083cad054e655eccb863e283d00aca888838f9c9"
+preserve = true
+
+[[files]]
+file = "config/immediatelyfast.json"
+hash = "351554b5d847acfb0dcdd05a93b5b93f27035178bcbde4d5193b4dc5a5a2f11b"
+preserve = true
+
+[[files]]
+file = "config/inventoryprofilesnext/inventoryprofiles.json"
+hash = "4a9f124cc1049653869e4967fae25dc629bc50af6c99d9d7871fc73d7ab9760e"
+preserve = true
+
+[[files]]
+file = "config/inventoryprofilesnext/villager-trading-config-v2.json"
+hash = "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
+preserve = true
+
+[[files]]
+file = "config/jei/blacklist.json"
+hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-client.ini"
+hash = "ac66af2bf840a4b255bb357c00fe36876fed248c466ee286b5275adcac843560"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-colors.ini"
+hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-debug.ini"
+hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-mod-id-format.ini"
+hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
+preserve = true
+
+[[files]]
+file = "config/jei/client/ingredient-list-mod-sort-order.ini"
+hash = "14051afefbd0ffb5a4d59ee90f1c048f28d5d32d39cf3cc52f43fe9d9f8e3c8d"
+preserve = true
+
+[[files]]
+file = "config/jei/client/ingredient-list-type-sort-order.ini"
+hash = "9c6c1c0e70a84a9f59399679f6ff5bc77cc1c39571d0a5453d2afa7d29fbcf51"
+preserve = true
+
+[[files]]
+file = "config/jei/client/jei-client.ini"
+hash = "7cc42d8ffbca7a4fe91e93564a7a590a7b531c673b104450adaf87b822a92601"
+preserve = true
+
+[[files]]
+file = "config/jei/client/recipe-category-sort-order.ini"
+hash = "a9fd005cba365b337d2db215326756fc7df8ac9bfc5a5b23aedd957bd7740d67"
+preserve = true
+
+[[files]]
+file = "config/justhammers-client.json5"
+hash = "ed3bac3d348193407c9dda60bb8e82aa12dde13168e84b8dbd80df5c7d44ec31"
+preserve = true
+
+[[files]]
+file = "config/justhammers-common.json5"
+hash = "102f9b2b460a4c5c37745811e6f071b9a657136ede6e3cc7578a2d1e5aec12e5"
+
+[[files]]
+file = "config/mezz_config/client/default/settings.ini"
+hash = "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249"
+preserve = true
+
+[[files]]
+file = "config/mezz_config_gui/client/default/mezz_config_gui.ini"
+hash = "df11a7df0d188590fbcdacfe5505232c9bbc3a838290db20ae71f5682a22b817"
+preserve = true
+
+[[files]]
+file = "config/mezz_config_gui/client/mod-navigation.ini"
+hash = "a7ef6f020d1b642a45cdbf704d2ef8ae2261026aa98884d6507be7369f2a26c3"
+preserve = true
+
+[[files]]
+file = "config/neoforge-client.toml"
+hash = "1f69c6a59370dc2ffeaeb140228778afed47f7c569009c48542e69dd27d77060"
+preserve = true
+
+[[files]]
+file = "config/neoforge-common.toml"
+hash = "caa885bd719c4fec0314b1da87c2a82b7ad18fb96a490a3e58338c6b499617b9"
+preserve = true
+
+[[files]]
+file = "config/neoforge-local.toml"
+hash = "6959d539cfc2bac5825567fba0f17a18421822538647d658c80d5b95c644cfad"
+preserve = true
+
+[[files]]
+file = "config/neoforge-server.toml"
+hash = "581d7b0b184d7ae435525131cc402f27d823ef2d93e46f0a8fa5a6fbdea1c439"
+preserve = true
+
+[[files]]
+file = "config/neoforge-synced.toml"
+hash = "581d7b0b184d7ae435525131cc402f27d823ef2d93e46f0a8fa5a6fbdea1c439"
+preserve = true
+
+[[files]]
+file = "config/particlerain/config.json"
+hash = "30596252f285ceb2688ebc910cf1bb6a31beb5d00e7dc5e3fe5e7d411f678fee"
+preserve = true
+
+[[files]]
+file = "config/particlerain/particles.json"
+hash = "c1f9e77274f17198d457392ac8d33c055f362ad5b653e02ea394056a5e1d05a1"
+preserve = true
+
+[[files]]
+file = "config/proplacer-client.toml"
+hash = "771f4f3cf0b2d3701d3e069d2369ba3def692b6e405d2eb3a4ee75c7ab3d74ce"
+preserve = true
+
+[[files]]
+file = "config/reachbehind-client.toml"
+hash = "45dfe9d3ba0405e772ddd6c5633f1af93b501004b0a020d9746bbb74fa8805ec"
+preserve = true
+
+[[files]]
+file = "config/reachbehind-common.toml"
+hash = "9865a4ef259aff6d5e7547223ba9fc122a59af2ca41eba27a88a542b7749c0f7"
+
+[[files]]
+file = "config/selectivebounds.json"
+hash = "1065f1c890f6fc07005fceb5f3ce941f6f560bb98538adf8c51788ad1d1f4d36"
+preserve = true
+
+[[files]]
+file = "config/sodium-mixins.properties"
+hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+preserve = true
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "6d6fbd5fa60fcdfed3c67ba4c7d92568084dd90798fdc5f4a178163b409965f6"
+preserve = true
+
+[[files]]
+file = "config/sound_physics_remastered/occlusion.properties"
+hash = "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb"
+preserve = true
+
+[[files]]
+file = "config/sound_physics_remastered/reflectivity.properties"
+hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
+preserve = true
+
+[[files]]
+file = "config/sound_physics_remastered/sound_rates.properties"
+hash = "25b097642214c4e8eadb5e715eeecf50d8dc420928e3e164767daaae239764e1"
+preserve = true
+
+[[files]]
+file = "config/sound_physics_remastered/soundphysics.properties"
+hash = "3987f5c781240b4e238d911acda871437d211c6e5646a940b97997e3c224081e"
+preserve = true
+
+[[files]]
+file = "config/soundphysicstweaks.json"
+hash = "a9b2b8723afe75941635543ed65990554cb19b9f68e66c1ffae2b6f8394c619a"
+preserve = true
+
+[[files]]
+file = "config/todolist-h2.json"
+hash = "c7e47f9d4a92f418b937565f2dc2e84320f36fda7c3966af4bef3b2bd030b383"
+preserve = true
+
+[[files]]
+file = "config/transition.json"
+hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
+preserve = true
+
+[[files]]
+file = "config/trashslot-local.toml"
+hash = "61b7d3a9676737fa53ec9fe8d967a1f551e7782a084e5f3b23ef96450a9af8a2"
+preserve = true
+
+[[files]]
+file = "config/trender.json"
+hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
+preserve = true
+
+[[files]]
+file = "config/xaero/lib/client.cfg"
+hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+preserve = true
+
+[[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+preserve = true
+
+[[files]]
+file = "config/xaero/lib/profiles/default.cfg"
+hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+preserve = true
+
+[[files]]
+file = "config/xaero/lib/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/client.cfg"
+hash = "a8b717a5bfbb9e52b89b1402609f2e0f6f1c886bf24aefbf74a9abcdd641c2fb"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/common.cfg"
+hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_client.json"
+hash = "94fc0e69a1754ef80c54e1f3c9193526c620b0ac646f94a4a0f560bcc58826a8"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_server.json"
+hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "ebcaff51118245abf1313bedf23387167d9d5bd887b33858d0418c6e3bea24f9"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
+hash = "f9a87e72967d8bc572a3665d05e7945306233351e85b7a33dc9b22fad08ede63"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+preserve = true
+
+[[files]]
+file = "config/xaero/world-map/client.cfg"
+hash = "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
+preserve = true
+
+[[files]]
+file = "config/xaero/world-map/common.cfg"
+hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+preserve = true
+
+[[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
+preserve = true
+
+[[files]]
+file = "config/xaero/world-map/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+preserve = true
+
+[[files]]
+file = "config/xaerohud.txt"
+hash = "59cb5e0bbf15509341ecfed502307c574e8e7d4500fc296945478147faeeb019"
+preserve = true
+
+[[files]]
+file = "config/xaeropatreon.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+preserve = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "72f97713af7726f5c19541fa5ea9f5b6e2025c0fff3f3ded0bf14f543465189b"
+metafile = true
+
+[[files]]
+file = "mods/brightlamps-1.2.0.jar"
+hash = "c5a14568f8ff05a97e3be08f7259a5ab78ddded0773fb4b7f3bbb7db47981f9c"
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "1023ea37f09ce8b1d524887406bf4c318df417af2f56fbab4174e4552e2c6254"
+metafile = true
+
+[[files]]
+file = "mods/dispenserplacing-1.2.0.jar"
+hash = "844a2e00193c388a3d702f84554bc08be1e704f94b57c5509f245ea152dc36e3"
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "0983736b10134f1204b6e528ef951d6ddd4031ee6f548095d5ea2e20591b6563"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizonstweaks-1.2.0.jar"
+hash = "08a07fef9594d2ed4bab2468a9457ddb33e046e79cba486a2bf7a49a104d0066"
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "2b2d4a5b806240e7cee36dd326a234a3d2c9a4494f661adcbd9a50ef92306149"
+metafile = true
+
+[[files]]
+file = "mods/dynamicweather-3.44.2.jar"
+hash = "b325b610a72e71b8ac38df0019545b8bc9230d4a5537a75a655570b954d07f8d"
+
+[[files]]
+file = "mods/easy-anvils.pw.toml"
+hash = "13fdebd2aa65f2bb3b37bfef03686b975bf4e1bc37bfb9674566bf9b59eeae19"
+metafile = true
+
+[[files]]
+file = "mods/easy-magic.pw.toml"
+hash = "2df8196c3e748efb045beead750f377963e0fb801464e2af5a6c380a0673d3bc"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "012419327612ba137b161f66fbba91663de8c21fd06336483f74b1f645bfd572"
+metafile = true
+
+[[files]]
+file = "mods/extreme_sound_muffler.pw.toml"
+hash = "c285070ef0794d2675f88c809578fd7a4f2c2d16f0b95c0fc61164e413dc2e5c"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "ecd9e70faca5584f8cb488905c333f9eeef03193674f03692a7bb32f1283fcdc"
+metafile = true
+
+[[files]]
+file = "mods/fusion-connected-textures.pw.toml"
+hash = "b384568b33964bebad8956e28064c1475cedea52bdd2fdc5171e82788fee47b2"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "9abed6729957aa407d52dc27a181596a8a8145e86fdbf0c60ccaee6e09f4b68b"
+metafile = true
+
+[[files]]
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "41525bd892196b797a3e00ff13e49466fa5a8aa2a204301e6c31be4073f885fd"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "48d5aa06142b4671b8e16191a93b44e5891522abe595d3ee8d48015717b89392"
+metafile = true
+
+[[files]]
+file = "mods/jeirecipebook-1.2.0.jar"
+hash = "8a23f4ccc4097c2b1af8cb56f47eb4d2a069803bd3d3251858549dd576ebb366"
+
+[[files]]
+file = "mods/just-hammers.pw.toml"
+hash = "210487518cf86e4e6af4f8d4cc39ea7523dc4383cd3739df8cb56eb6cac6ffb9"
+metafile = true
+
+[[files]]
+file = "mods/libipn.pw.toml"
+hash = "a22fdebb29eb75d7da707dd4a713289145c947ecafeeb2c002754ec00b053538"
+metafile = true
+
+[[files]]
+file = "mods/logoutchunk-1.1.0.jar"
+hash = "f0ab4c00a56012e9eca996cc803c4ecdad42391ca4bef4c78f8b7b632c757cbc"
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "dea264948b0e287ed078f027510c56a5583b8c7420ce589de765b76f45fdc4b7"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfiggui.pw.toml"
+hash = "1166323b0f466142d75a0b3f85093c80f1079b376260549706f6af14489f6078"
+metafile = true
+
+[[files]]
+file = "mods/minecraft_autotools.pw.toml"
+hash = "8e73205797f09ad7acfc1f7f6a0583e5e91f35c15d96ebe9ba9752afc9d8aac3"
+metafile = true
+
+[[files]]
+file = "mods/nanite-library.pw.toml"
+hash = "56f2303a005cf0e30bfaf7e0be3d66c27df8992472ab6bbec7b1180413d69091"
+metafile = true
+
+[[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "0b782970a7535e5eaa576b091c9a913358ae2261604ad9eea0d884bc4b358ead"
+metafile = true
+
+[[files]]
+file = "mods/particleraintweaks-1.3.0.jar"
+hash = "cf7cff9ccf2f7d8b380bdc77f89e508ec756433d04a2d5ec29a183c6596873de"
+
+[[files]]
+file = "mods/pro-placer.pw.toml"
+hash = "315f3157de78495fb8d0293ae062e62dfa3e5f3254330d5c43c2ab6e7923f7a8"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "617ca178171cd00cc8169ffced96b2e74f566bb9dfb41a6e10d0d905ac82e03c"
+metafile = true
+
+[[files]]
+file = "mods/reachbehind-v26.4.0-local-mc26.4.x+neoforge.jar"
+hash = "fea89d7a166e9d0c2ee942cec7816b43ebea9b3fd3cf295a0e24026521641df8"
+
+[[files]]
+file = "mods/selectivebounds-neoforge-26.4-0.0.5.jar"
+hash = "4e1f9638f939a5364f63f361dc612cd22fc4435cafc447263a0a850d2c67541c"
+
+[[files]]
+file = "mods/sneaktoggle-1.1.0.jar"
+hash = "144d550f5793bd2e198d4a1de0de7189b805f28ec126dd75b7aef7ec457bdf92"
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "4cadd22d442a0a468c7fa37124d8f368ff124d0fb8e83edcb564e90c26b85801"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "c952bac88ee752839eb3a79478841fc16211afb37bc5c997e69687e918b39467"
+metafile = true
+
+[[files]]
+file = "mods/soundphysicstweaks-2.1.0.jar"
+hash = "e3015b6332166a3d1799925596c0bf54c29c08485424fe823fae1a996b7724cd"
+
+[[files]]
+file = "mods/todolist-neoforge-26.4-1.4.3-mc26.4.jar"
+hash = "e17bcd11ec9d00a25286cb90286b798edfc495b3aac240bd95817539432fd4b6"
+
+[[files]]
+file = "mods/todolisttweaks-1.0.0.jar"
+hash = "9291d0c254cb0901f0e341723f04f190943a2009d5affe4b870253c066c9aac4"
+
+[[files]]
+file = "mods/trashslot.pw.toml"
+hash = "f78919001dd7af51b72abb3dee2b1906af7170d67602460886f9e63507f5bcca"
+metafile = true
+
+[[files]]
+file = "mods/weatherreach-1.1.0.jar"
+hash = "196f0dce2f99d8873d5b171509c2a0af25b5eccea20d617d809c99de2f85bb98"
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "e64daf7d7bc9ca2678a955fa59be1c50c5703788182e9c6a84dc094ec9679458"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "e8480eda50c2a30a34f5d18a290d83f22302a502c522513b24f532221ac63332"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "37b73c5773007e11275816462ee23f360b7353335a15c382f1544e0dc13061b4"
+preserve = true
+
+[[files]]
+file = "resourcepacks/Glass Borders Connected Fix.zip"
+hash = "cb97463e3f4a5528a6459ac4811e7bcd4df66231b8b6ada30dd73d2bd0fe90f4"
+
+[[files]]
+file = "resourcepacks/Glass Borders Connected.zip"
+hash = "1a3092af4cf2de03618cf61802262f2af6a0b28c3f6bed868a2e794c561d71f9"
+
+[[files]]
+file = "resourcepacks/Stripped_Signs.zip"
+hash = "48894ee1257482ba5d48184444fc4f3cdfb3e7908378bf4c51e892dc88e9c6fd"
+
+[[files]]
+file = "resourcepacks/better-tulips.pw.toml"
+hash = "b93e7cc9610cf73fa6ba441c0dcdb21d89988b2e93898616d4285341b4923215"
+metafile = true
+
+[[files]]
+file = "resourcepacks/lithosfont.pw.toml"
+hash = "3945a6bb19720f648bed0728f3f2d557b6b5b3641565721f71db53dd14211dba"
+metafile = true

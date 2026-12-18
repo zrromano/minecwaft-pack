@@ -1,0 +1,13 @@
+name = "Particle Rain"
+filename = "particlerain-4.0.5+26.4-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nrikgvxm/versions/LbrnU69P/particlerain-4.0.5%2B26.4-neoforge.jar"
+hash-format = "sha512"
+hash = "04f43dcafbb10038072c546626bc3cccee322f7754a121f6496a7de54b029b4516ca579a2d32afdab8206e18269b12a76f328de41d8b69ea575c8f1feb1cdd21"
+
+[update]
+[update.modrinth]
+mod-id = "nrikgvxm"
+version = "LbrnU69P"

@@ -1,0 +1,13 @@
+name = "Extreme sound muffler"
+filename = "ExtremeSoundMuffler-4.08_NeoForge-26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5IIKsxiL/versions/AiuLNuTt/ExtremeSoundMuffler-4.08_NeoForge-26.4.jar"
+hash-format = "sha512"
+hash = "f5ef98f821473f5810768930d2dc50b1b3bcc298cdab242e2cf545256543de71a80039951faf9d3281487a70a2ed4bc06350c086dd8dce1607316d45cbc5b554"
+
+[update]
+[update.modrinth]
+mod-id = "5IIKsxiL"
+version = "AiuLNuTt"

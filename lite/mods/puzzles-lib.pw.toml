@@ -1,0 +1,13 @@
+name = "Puzzles Lib"
+filename = "puzzleslib-v26.4.2-mc26.4.x+neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QAGBst4M/versions/RRo3IWPU/puzzleslib-v26.4.2-mc26.4.x%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "3a033821050a07cefbb7d8767fb4ea605743782fcc8a1e470a210ed8605d0aed4248732e67cd9da0d974c9fe792d5dc846f9d761f69c5514d6444c7526a93efe"
+
+[update]
+[update.modrinth]
+mod-id = "QAGBst4M"
+version = "RRo3IWPU"

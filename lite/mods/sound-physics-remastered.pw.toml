@@ -1,0 +1,13 @@
+name = "Sound Physics Remastered"
+filename = "sound-physics-remastered-neoforge-1.5.4+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qyVF9oeo/versions/Dzwk42Bd/sound-physics-remastered-neoforge-1.5.4%2B26.4.jar"
+hash-format = "sha512"
+hash = "3bb4276fc4f7ca44e0163c71a4b9d8fcf4f89925812f986412baae2a75f59512748718a6e684c82e89a0ee3c46310ee3e891ed6c67f6121e7bbdb92bd868a37b"
+
+[update]
+[update.modrinth]
+mod-id = "qyVF9oeo"
+version = "Dzwk42Bd"

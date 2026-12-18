@@ -1,0 +1,13 @@
+name = "Nanite Library"
+filename = "nanite-library-neoforge-26.4.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xSlNcCOe/versions/AwGfnmkN/nanite-library-neoforge-26.4.0.1.jar"
+hash-format = "sha512"
+hash = "8f54a95d9683079a893afb123846078df9a0ebd1ad72eec9412f31e875687c7358576beda6312855a9706ec7dea1125bc78e285b21dc20e00b600061b46931f8"
+
+[update]
+[update.modrinth]
+mod-id = "xSlNcCOe"
+version = "AwGfnmkN"

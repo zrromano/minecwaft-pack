@@ -1,0 +1,13 @@
+name = "Inventory Profiles Next"
+filename = "InventoryProfilesNext-neoforge-26.4-2.3.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/O7RBXm3n/versions/EBjahiIY/InventoryProfilesNext-neoforge-26.4-2.3.9.jar"
+hash-format = "sha512"
+hash = "d790ce9e9cf0ec1dfa58e6349f1b83b6fd6a2ee1084226aa036d138defd6259bd778307c335d9ef551638deb414cc9225bd99f41e276098b81ac4edbd86604c8"
+
+[update]
+[update.modrinth]
+mod-id = "O7RBXm3n"
+version = "EBjahiIY"

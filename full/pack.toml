@@ -1,0 +1,12 @@
+name = "Minecwaft"
+version = "a0b90d28"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a0b90d28a749af170751d9787716e1b3f9296571c509a2bc86525e14aab974fe"
+
+[versions]
+minecraft = "26.4"
+neoforge = "26.4.0.34-beta"

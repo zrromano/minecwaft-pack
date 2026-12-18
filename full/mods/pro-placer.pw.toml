@@ -1,0 +1,13 @@
+name = "Pro Placer"
+filename = "proplacer-v26.4.0-mc26.4.x+neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LhK0LkWd/versions/r96iLMjK/proplacer-v26.4.0-mc26.4.x%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "7a0a30ab80fdf7565928de1df86612f0e2e40b342c22f562f5f646594ad7099e696a7ab3e7934b76e36e5df078e5fcbcf034d38102eb142546779c9fa581c7c3"
+
+[update]
+[update.modrinth]
+mod-id = "LhK0LkWd"
+version = "r96iLMjK"

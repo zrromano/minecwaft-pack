@@ -1,0 +1,25 @@
+{
+  "toggle": false,
+  "disableCreative": true,
+  "keepSlot": false,
+  "hotbarOnly": false,
+  "preferHotbarTool": true,
+  "preferLowDurability": false,
+  "preserveDurability": true,
+  "alwaysPreferFortune": false,
+  "onlySwitchIfNecessary": false,
+  "switchBack": false,
+  "showDPS": false,
+  "changeForEntities": true,
+  "keepAxe": false,
+  "preferSilkTouch": "never",
+  "enabled": "always",
+  "ignoredSlots": [],
+  "targetSlots": [
+    3
+  ],
+  "ignoredInventorySlots": [],
+  "minDurability": 0.0,
+  "durabilityCheck": false,
+  "experimentalBreakDelay": false
+}
