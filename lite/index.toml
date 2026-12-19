@@ -348,6 +348,10 @@ hash = "1023ea37f09ce8b1d524887406bf4c318df417af2f56fbab4174e4552e2c6254"
 metafile = true
 
 [[files]]
+file = "mods/damper-1.0.0.jar"
+hash = "eca46db3fc560d3d258cedb40b3b706f26002f7af9d4f95494ce0672ab91fefc"
+
+[[files]]
 file = "mods/dispenserplacing-1.2.0.jar"
 hash = "844a2e00193c388a3d702f84554bc08be1e704f94b57c5509f245ea152dc36e3"
 
