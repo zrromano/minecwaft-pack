@@ -339,8 +339,8 @@ hash = "72f97713af7726f5c19541fa5ea9f5b6e2025c0fff3f3ded0bf14f543465189b"
 metafile = true
 
 [[files]]
-file = "mods/brightlamps-2.0.0.jar"
-hash = "28a0fbe12c1c3a1246305b4bc000232366b13145a443ca536a9afd5dfb0dbd74"
+file = "mods/brightlamps-2.1.0.jar"
+hash = "60dd73c14d8424c4741c1bd9b9178ba8b330b5825c8052764c4715962978f48e"
 
 [[files]]
 file = "mods/chunk-loaders.pw.toml"
