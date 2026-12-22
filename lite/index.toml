@@ -403,6 +403,10 @@ hash = "c285070ef0794d2675f88c809578fd7a4f2c2d16f0b95c0fc61164e413dc2e5c"
 metafile = true
 
 [[files]]
+file = "mods/feeding-trough-1.1.0.jar"
+hash = "74828f730eec34d7c3454985f9878f0b48da1a2e6f3c8cfa3d07d86bf76ea77b"
+
+[[files]]
 file = "mods/feeding-trough.pw.toml"
 hash = "a923b8c8ba276e6b10b7c86df7685e2b1a86210b6b1e1a55b3e1df8f42feb90f"
 metafile = true
