@@ -22,6 +22,8 @@ licenses. The rest are hosted here:
   - Selective Bounds (GPL-3.0): https://github.com/zrromano/SelectiveBounds/tree/26.4
   - Reach Behind (MPL-2.0): https://github.com/zrromano/reach-behind/tree/26.4
   - TodoList (MIT, `licenses/TodoList-LICENSE.txt`): https://github.com/spacehouse/todoList
+- A build of Feeding Trough by sltworld (AGPL-3.0) in which the trough is a block of its own, with its source:
+  https://github.com/zrromano/feeding-trough
 - Resource packs: Glass Borders Connected and its fix, made for this server, and Stripped Signs by
   Duisterethomas (MIT, `licenses/Stripped-Signs-LICENSE.txt`), changed only to accept Minecraft 26.4's
   resource pack format.
