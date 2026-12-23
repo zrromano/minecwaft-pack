@@ -86,7 +86,7 @@ hash = "ed6016561d62f9cb2447362594aa0c5d999eefac429fc29206b5eefb7c7e1dda"
 
 [[files]]
 file = "config/iris.properties"
-hash = "041e5ebcbc6f0aa11072c77634b587311b3e96be9a5c4f93464f02a114e2eb09"
+hash = "47ce60f871108ad48491b188ee2d0d7ac4909abddbfc72a48a9fdfd3b4aa1ed8"
 preserve = true
 
 [[files]]
