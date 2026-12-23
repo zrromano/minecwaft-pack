@@ -1,0 +1,43 @@
+#Percent, on top of Minecraft's Weather slider
+[volume]
+	# Default: 100
+	# Range: 0 ~ 100
+	wind = 100
+	# Default: 100
+	# Range: 0 ~ 100
+	snowfall = 100
+	# Default: 100
+	# Range: 0 ~ 100
+	distant_rain = 100
+	# Default: 100
+	# Range: 0 ~ 100
+	distant_thunder = 100
+	# Default: 100
+	# Range: 0 ~ 100
+	sky_rift = 100
+	# Default: 100
+	# Range: 0 ~ 100
+	rain = 100
+
+#Percent of the usual particles
+[performance]
+	# Default: 100
+	# Range: 0 ~ 100
+	heavy_snow = 100
+	# Default: 100
+	# Range: 0 ~ 100
+	sand_and_tumbleweeds = 100
+
+[sounds]
+	background_wind = true
+	gusts = true
+	rustles = true
+	debris = true
+	whistles = true
+	drafts = true
+	snowfall = true
+	distant_thunder = true
+	sky_rift = true
+	steady_rain = true
+	distant_rain_sound = true
+	rain_edge_sound = true

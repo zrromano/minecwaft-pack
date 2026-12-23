@@ -6,3 +6,4 @@ requires_empty_hand = false
 #Attempt interaction with the supporting block when clicking on an attached block before falling back to the originally clicked block itself.
 #Allows for opening attached containers such as chests and crafting tables without clicking on them directly.
 pass_clicks_to_attached_block = true
+

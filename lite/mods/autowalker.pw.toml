@@ -1,0 +1,13 @@
+name = "Duper's Auto Walk"
+filename = "DuperAutoWalk-0.3.0+26.4-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TdmWJlQa/versions/EJ0oQJb5/DuperAutoWalk-0.3.0%2B26.4-neoforge.jar"
+hash-format = "sha512"
+hash = "0641babf9c59c1c43142396b7de99032d38fbf810dd99c1ce11d709d711afd20f2867354ea8ec062bcd864519d0f0348d3c4a10058e9195cb38280261f2d7732"
+
+[update]
+[update.modrinth]
+mod-id = "TdmWJlQa"
+version = "EJ0oQJb5"

@@ -1,0 +1,11 @@
+{
+  "feedback": "HUD",
+  "walk_in_gui": true,
+  "coords_x": 16,
+  "hud_feedback": true,
+  "size": "SIXTEEN",
+  "size_pixels": 16,
+  "position": "TOP_LEFT",
+  "chat_feedback": false,
+  "coords_y": 16
+}

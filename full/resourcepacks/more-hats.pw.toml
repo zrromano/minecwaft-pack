@@ -1,0 +1,13 @@
+name = "More Hats"
+filename = "MoreHats-v2.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YQFHgeFv/versions/riuuyy2b/MoreHats-v2.0.zip"
+hash-format = "sha512"
+hash = "347ee130c993467957ff0b5eb55cd8a314a24293e3ae03e502d09e14025e25de29796e572c0c7c39162af0d6bf90cc7db3510be731250aa5dc8a3bf7b21c81ea"
+
+[update]
+[update.modrinth]
+mod-id = "YQFHgeFv"
+version = "riuuyy2b"

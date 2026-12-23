@@ -13,3 +13,4 @@ normal_placement_blocks = ["minecraft:scaffolding"]
 #Treat sneaking as active while placing blocks via the fast placement mechanic or reach-around. Allows block placement to work with interactable blocks such as chests and fence gates.
 #Default Value: false
 bypass_use_block = false
+

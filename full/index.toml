@@ -12,23 +12,38 @@ preserve = true
 
 [[files]]
 file = "config/autotools/lists.json"
-hash = "f34ed7fb03b9b0613d1e36fc84797451799d89a59bfe8081cd37e16a058905f2"
+hash = "45db19ce0c1337923d62565909f2f60eaa47c3cccbcb298d1ed8daa375177b01"
+
+[[files]]
+file = "config/chunkloaders-common.toml"
+hash = "f1ae08a98592f84f216958a1ca3cf5042c3ada5d16384fe948de6986b0f6240a"
+
+[[files]]
+file = "config/cosmeticarmorreworked-client.toml"
+hash = "253d2809b4d53e593ba89fc968568a3615bb14e94eda37db6c47c45081cb6366"
+preserve = true
+
+[[files]]
+file = "config/cosmeticarmorreworked-local.toml"
+hash = "739c2b3b1cdc2eca9765a1bdd30522912a79e98686a1d1a91b84af573e363628"
+
+[[files]]
+file = "config/duperautowalk.json"
+hash = "806595bed341ce399a88e64b4eb935367e0c5a16e8abcf5931d060dcf5a6be51"
+preserve = true
+
+[[files]]
+file = "config/dynamicweather-client.toml"
+hash = "4c67f7e2d99da6539c89ee83ba5b3249cbcfed0081d7130be5f27240e7557241"
 preserve = true
 
 [[files]]
 file = "config/easyanvils-client.toml"
-hash = "a1a66b3343b5fa32be1d2cd1926010d46d3b79b21285da7e3a36fa54105f118b"
-preserve = true
-
-[[files]]
-file = "config/easymagic-client-1.toml.bak"
-hash = "17d251d376b84d983cbc7743b12889d2207f8e98042e55b751386d8be887beb7"
-preserve = true
+hash = "549c1d3394f2cf717f28974a4e3e8792e0806c2ba4d1e9dde483cab771239977"
 
 [[files]]
 file = "config/easymagic-client.toml"
-hash = "18c964a704804f38876bb1cd4bba38b5f5c64487458b0ba1baf4b26730d195b3"
-preserve = true
+hash = "bd60df1d6142b4af14430668daf31640859be7552f3a88d2538c049d24e48ea6"
 
 [[files]]
 file = "config/entityculling.json"
@@ -57,7 +72,7 @@ preserve = true
 
 [[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json"
-hash = "4a9f124cc1049653869e4967fae25dc629bc50af6c99d9d7871fc73d7ab9760e"
+hash = "023fa7f2a8138c569e204e7850157c9bdfc7d1f761c9a2be27857fb37afa79ff"
 preserve = true
 
 [[files]]
@@ -67,12 +82,11 @@ preserve = true
 
 [[files]]
 file = "config/iris-excluded.json"
-hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
-preserve = true
+hash = "ed6016561d62f9cb2447362594aa0c5d999eefac429fc29206b5eefb7c7e1dda"
 
 [[files]]
 file = "config/iris.properties"
-hash = "063a954af85dd17acbf693ebbb43edb6e7f0ebd73f9b3ef26180f21ae4671ca3"
+hash = "041e5ebcbc6f0aa11072c77634b587311b3e96be9a5c4f93464f02a114e2eb09"
 preserve = true
 
 [[files]]
@@ -102,7 +116,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "14051afefbd0ffb5a4d59ee90f1c048f28d5d32d39cf3cc52f43fe9d9f8e3c8d"
+hash = "c64e5a0f42b9148b9dcf16bb80b098c7dfa45813033e3b34a5f41a3ef57f12cb"
 preserve = true
 
 [[files]]
@@ -112,7 +126,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/jei-client.ini"
-hash = "7cc42d8ffbca7a4fe91e93564a7a590a7b531c673b104450adaf87b822a92601"
+hash = "30ff09911765c5fd4611484eccd392f473908f3bc58466d1a314f5d50c12c558"
 preserve = true
 
 [[files]]
@@ -122,12 +136,11 @@ preserve = true
 
 [[files]]
 file = "config/justhammers-client.json5"
-hash = "ed3bac3d348193407c9dda60bb8e82aa12dde13168e84b8dbd80df5c7d44ec31"
-preserve = true
+hash = "49f3486bae84724b770c0e53f925a7cb03bb6ac12cc4fa1e8ee52c7223916b95"
 
 [[files]]
 file = "config/justhammers-common.json5"
-hash = "102f9b2b460a4c5c37745811e6f071b9a657136ede6e3cc7578a2d1e5aec12e5"
+hash = "b9c420b0ef60a91e6c63fbafb566ab59f292d2f2e92c6b3a5d9fd93a590e5c0a"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -170,33 +183,33 @@ hash = "581d7b0b184d7ae435525131cc402f27d823ef2d93e46f0a8fa5a6fbdea1c439"
 preserve = true
 
 [[files]]
+file = "config/packsettings.json"
+hash = "540c0102bf3427654feed5258235c4c32906ebafcf9d4444717f9f1cd9fcd778"
+
+[[files]]
 file = "config/particlerain/config.json"
 hash = "d94b520e117d8da88ce211c6c0f4c8cf8ba62d284082639aa5352011f103dc9d"
 preserve = true
 
 [[files]]
 file = "config/particlerain/particles.json"
-hash = "c1f9e77274f17198d457392ac8d33c055f362ad5b653e02ea394056a5e1d05a1"
-preserve = true
+hash = "cdd002e9d121dcc852f2c57f742fe1f69b741e144ee07238e53a950530512bc1"
 
 [[files]]
 file = "config/proplacer-client.toml"
-hash = "771f4f3cf0b2d3701d3e069d2369ba3def692b6e405d2eb3a4ee75c7ab3d74ce"
-preserve = true
+hash = "433f804385a565bd2fae49fedb3dc4b032b692c016c9ba7316166cea3182ac8d"
 
 [[files]]
 file = "config/reachbehind-client.toml"
-hash = "45dfe9d3ba0405e772ddd6c5633f1af93b501004b0a020d9746bbb74fa8805ec"
-preserve = true
+hash = "51781d662009585bb18a278713b0ae4050416d92d734aa8840108208d69bc954"
 
 [[files]]
 file = "config/reachbehind-common.toml"
-hash = "9865a4ef259aff6d5e7547223ba9fc122a59af2ca41eba27a88a542b7749c0f7"
+hash = "8468a022f65adef3e8b4a38c3556639f74c15f1b9b7706da813b320dc6a5e335"
 
 [[files]]
 file = "config/selectivebounds.json"
-hash = "1065f1c890f6fc07005fceb5f3ce941f6f560bb98538adf8c51788ad1d1f4d36"
-preserve = true
+hash = "9d53b08b1fb0f9eb661c61754d58e894b45d1cd62371d94758bed9c5f2304316"
 
 [[files]]
 file = "config/sodium-mixins.properties"
@@ -210,28 +223,23 @@ preserve = true
 
 [[files]]
 file = "config/sound_physics_remastered/occlusion.properties"
-hash = "a6f7a174be123693c1fd2be422dfa766af600a556c3f1497edc564fb4dc443b0"
-preserve = true
+hash = "748a51753d158c373c1fe65f9799d7a95b5cde79ce619ea4d5e5fa639b97713d"
 
 [[files]]
 file = "config/sound_physics_remastered/reflectivity.properties"
-hash = "f9213f0d62f7e20a850ad812b5ccfbfbde3925426bba557e79e8979f98242e8e"
-preserve = true
+hash = "f3af32fec95fcc367a169637d21e70cf071b63e717d83fc6406168c79721b789"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "b83b9fddfa8d20cc335c07471bcd23e9037d48e46fabcfad72c885a34ffa7e8b"
-preserve = true
+hash = "a615af6b9a4c30cc9fdcababbdaa0afbf6df101092083d7475cceacae9f9c963"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
-hash = "42fb834d05ea850a644669ea657a960bacbbec93f6bfd40fea0c78d783aceafa"
-preserve = true
+hash = "efe3d9b5769a700c41bec3d45e5824b8e142efcee79e6cbedf126fb9afd588ff"
 
 [[files]]
 file = "config/soundphysicstweaks.json"
-hash = "f15bbb893487b5beb53c590c61fee2605b8d1ad9fb5fe2813aad6f7adf41a4bc"
-preserve = true
+hash = "7af83ce7f165434b0ad566e38dc2fecfbff3053df7c3dd3d11f0430932cbc69d"
 
 [[files]]
 file = "config/todolist-h2.json"
@@ -342,6 +350,11 @@ preserve = true
 file = "config/xaeropatreon.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 preserve = true
+
+[[files]]
+file = "mods/autowalker.pw.toml"
+hash = "028152fd1b9abe064f4901d67d037bad6c03fc2b42a5664f67415c16eda3edbe"
+metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
@@ -488,6 +501,10 @@ hash = "56f2303a005cf0e30bfaf7e0be3d66c27df8992472ab6bbec7b1180413d69091"
 metafile = true
 
 [[files]]
+file = "mods/packsettings-1.0.0.jar"
+hash = "1fd02ac03e3f95026b2f9b6c20a3967b4f15c07162c43364043556b38bb22c01"
+
+[[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "0b782970a7535e5eaa576b091c9a913358ae2261604ad9eea0d884bc4b358ead"
 metafile = true
@@ -571,7 +588,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "91a90c2d223fe5b9813e961afc493bd0c5628d7293fa6a900ed68d12974eca3b"
+hash = "d2b693faf975360fcd5e497b86659175784e19367415de039aecee54fbbe83d4"
 preserve = true
 
 [[files]]
@@ -597,9 +614,18 @@ hash = "3945a6bb19720f648bed0728f3f2d557b6b5b3641565721f71db53dd14211dba"
 metafile = true
 
 [[files]]
+file = "resourcepacks/more-hats.pw.toml"
+hash = "d54f9ef46af71caae5ac5020f136c4f2b2df7f97cbba9a14e5d1865ac25ad128"
+metafile = true
+
+[[files]]
+file = "resourcepacks/small-shield-totem.pw.toml"
+hash = "23867aec2b3c28e8bdd45cabd87820c6a4de3d7fabfb16160ad6f59a336236e8"
+metafile = true
+
+[[files]]
 file = "shaderpacks/I Like Vanilla v1.5.0b.zip.txt"
-hash = "ed3a92d8e6d38f5659c516c70753c2ff7968086e17be034286fbedec1bb52bf8"
-preserve = true
+hash = "de47eb408fbc692418a8fd7f627a9d9da5f8b7c1b6d495e761ce3f43bc229d95"
 
 [[files]]
 file = "shaderpacks/i-like-vanilla.pw.toml"
