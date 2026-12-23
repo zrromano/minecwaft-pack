@@ -188,7 +188,7 @@ hash = "cdd002e9d121dcc852f2c57f742fe1f69b741e144ee07238e53a950530512bc1"
 
 [[files]]
 file = "config/proplacer-client.toml"
-hash = "433f804385a565bd2fae49fedb3dc4b032b692c016c9ba7316166cea3182ac8d"
+hash = "655901ac3e17ba31707af4b29d4a9edbadc0f3e7867d2f5406e938cb0da2a9c0"
 
 [[files]]
 file = "config/reachbehind-client.toml"
@@ -226,7 +226,7 @@ hash = "a615af6b9a4c30cc9fdcababbdaa0afbf6df101092083d7475cceacae9f9c963"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
-hash = "f244c77744a9fca5fb5a056192f8bd2365d086bb33452582e8b4f14242080377"
+hash = "64233c33a991507666f0606599da7c2bf2790941bb6f42097944ec79c713bb0b"
 
 [[files]]
 file = "config/soundphysicstweaks.json"
@@ -571,7 +571,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "161a04aac1334c7585e9c95e9e3569619a9bbc4db27192ca019fbf2d99a0cf84"
+hash = "83b5beacc0596c6ea6c630bfd977e94afc4d90094fa504085a2851ef61324b45"
 preserve = true
 
 [[files]]
