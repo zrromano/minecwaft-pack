@@ -7,8 +7,8 @@ The client packs for the Minecwaft server, in [packwiz](https://packwiz.infra.li
 
 Players import a Prism Launcher instance from the server's owner once. Before each launch it runs
 [packwiz-installer](https://github.com/packwiz/packwiz-installer) (MIT), which brings the instance up to date with
-its pack. Config files and `options.txt` are installed once as starting values and are then the player's own,
-apart from the few that the server's mods rely on.
+its pack. Settings follow the server owner's, apart from personal ones, such as controls, volume and video settings:
+those are installed once as starting values and are then the player's own.
 
 ## Where the files come from
 
