@@ -3,6 +3,7 @@
   "rayBounces": 24,
   "distanceByPath": true,
   "pathFullAt": 32,
+  "silentBehind": 5,
   "occlusionSmoothing": 0.25
 }
 

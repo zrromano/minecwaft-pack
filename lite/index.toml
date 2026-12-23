@@ -226,11 +226,11 @@ hash = "a615af6b9a4c30cc9fdcababbdaa0afbf6df101092083d7475cceacae9f9c963"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
-hash = "64233c33a991507666f0606599da7c2bf2790941bb6f42097944ec79c713bb0b"
+hash = "f244c77744a9fca5fb5a056192f8bd2365d086bb33452582e8b4f14242080377"
 
 [[files]]
 file = "config/soundphysicstweaks.json"
-hash = "adb30c9ddac94e0a766011f6ecb1fd070716944454810ae5bd26276337fb8fbb"
+hash = "7105ffe78e761b15e792b49a7427e5d077bc472f26d1640bc27a822732197abb"
 
 [[files]]
 file = "config/todolist-h2.json"
@@ -571,7 +571,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "7344a57e4ca50e2c8a8dc819e03405587eb56310d2fc5c0a88d6cd5b33d52a0f"
+hash = "161a04aac1334c7585e9c95e9e3569619a9bbc4db27192ca019fbf2d99a0cf84"
 preserve = true
 
 [[files]]
