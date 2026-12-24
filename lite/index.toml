@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "d7ed40dc438db0aca7c5927b2b7ad8a3ec6361755f2c1efd60b7f8299ae819c5"
+hash = "2619ef20f762a6b1923ee2c33956c879ee6499c57d81af8b02505ca5807068c3"
 preserve = true
 
 [[files]]
