@@ -467,8 +467,8 @@ file = "mods/jeirecipebook-1.2.0.jar"
 hash = "8a23f4ccc4097c2b1af8cb56f47eb4d2a069803bd3d3251858549dd576ebb366"
 
 [[files]]
-file = "mods/jukeboxcatchup-1.0.0.jar"
-hash = "200368bb7fbb85b76f1f66ba365886054f7aa45f5d404948ab699531e29aea8a"
+file = "mods/jukeboxcatchup-1.1.0.jar"
+hash = "94a3013bbe9205808918a6793b64d5ad77c86666ce8aefd078edf644267d280b"
 
 [[files]]
 file = "mods/just-hammers.pw.toml"
