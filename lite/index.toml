@@ -417,8 +417,8 @@ hash = "c285070ef0794d2675f88c809578fd7a4f2c2d16f0b95c0fc61164e413dc2e5c"
 metafile = true
 
 [[files]]
-file = "mods/feeding-trough-1.1.0.jar"
-hash = "74828f730eec34d7c3454985f9878f0b48da1a2e6f3c8cfa3d07d86bf76ea77b"
+file = "mods/feeding-trough-1.2.0.jar"
+hash = "b22c976531666aa09b47e3a6b4c576e47473f997042bd72ef28bb2cff21f8712"
 
 [[files]]
 file = "mods/ferrite-core.pw.toml"
@@ -501,8 +501,8 @@ file = "mods/particleraintweaks-1.3.0.jar"
 hash = "cf7cff9ccf2f7d8b380bdc77f89e508ec756433d04a2d5ec29a183c6596873de"
 
 [[files]]
-file = "mods/pausestasis-1.0.0.jar"
-hash = "7237419bcd9d968ce901b9fd666d60130ee917400fda1f4e3a944c7ef591da33"
+file = "mods/pausestasis-1.0.1.jar"
+hash = "091a0159623dd815eff8c1f6f8922dfa8e5d819ca6bc044874c663785380a363"
 
 [[files]]
 file = "mods/pro-placer.pw.toml"
