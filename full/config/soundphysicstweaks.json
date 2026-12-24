@@ -1,6 +1,6 @@
 {
-  "rayCount": 128,
-  "rayBounces": 128,
+  "rayCount": 64,
+  "rayBounces": 32,
   "distanceByPath": true,
   "pathFullAt": 32.0,
   "silentBehind": 5.0,
