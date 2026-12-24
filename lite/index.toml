@@ -417,8 +417,8 @@ hash = "c285070ef0794d2675f88c809578fd7a4f2c2d16f0b95c0fc61164e413dc2e5c"
 metafile = true
 
 [[files]]
-file = "mods/feeding-trough-1.2.0.jar"
-hash = "b22c976531666aa09b47e3a6b4c576e47473f997042bd72ef28bb2cff21f8712"
+file = "mods/feeding-trough-1.2.1.jar"
+hash = "bfc8196b43ae82ab99dbad3b581b78208a91462d6cf08bc4efdd8d1c46b235c3"
 
 [[files]]
 file = "mods/ferrite-core.pw.toml"
