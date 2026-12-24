@@ -518,6 +518,10 @@ file = "mods/particleraintweaks-1.3.0.jar"
 hash = "cf7cff9ccf2f7d8b380bdc77f89e508ec756433d04a2d5ec29a183c6596873de"
 
 [[files]]
+file = "mods/pausestasis-1.0.0.jar"
+hash = "7237419bcd9d968ce901b9fd666d60130ee917400fda1f4e3a944c7ef591da33"
+
+[[files]]
 file = "mods/pro-placer.pw.toml"
 hash = "315f3157de78495fb8d0293ae062e62dfa3e5f3254330d5c43c2ab6e7923f7a8"
 metafile = true
