@@ -175,7 +175,7 @@ preserve = true
 
 [[files]]
 file = "config/packsettings.json"
-hash = "fa387fb39a4bda65aa0ad97c646038d1b933359c522d695e560adcb1bab9ed79"
+hash = "3a33ae7ee123a47efdb112094abfb4224fe008128bbbeb58d6b2aa4770d26e7c"
 
 [[files]]
 file = "config/particlerain/config.json"
