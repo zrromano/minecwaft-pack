@@ -29,7 +29,7 @@
     "mods/asyncparticles.pw.toml": "asyncparticles",
     "mods/autowalker.pw.toml": "duperautowalk",
     "mods/balm.pw.toml": "balm",
-    "mods/brightlamps-2.4.0.jar": "brightlamps",
+    "mods/brightlamps-2.4.1.jar": "brightlamps",
     "mods/chunk-loaders.pw.toml": "chunkloaders",
     "mods/cloth-config.pw.toml": "cloth_config",
     "mods/cosmeticarmornext-neoforge-26.4-v2.jar": "cosmeticarmorreworked",
@@ -86,7 +86,7 @@
   "lite": {
     "mods/autowalker.pw.toml": "duperautowalk",
     "mods/balm.pw.toml": "balm",
-    "mods/brightlamps-2.4.0.jar": "brightlamps",
+    "mods/brightlamps-2.4.1.jar": "brightlamps",
     "mods/chunk-loaders.pw.toml": "chunkloaders",
     "mods/cloth-config.pw.toml": "cloth_config",
     "mods/cosmeticarmornext-neoforge-26.4-v2.jar": "cosmeticarmorreworked",
