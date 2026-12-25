@@ -84,6 +84,7 @@
     "mods/xaeros-world-map.pw.toml": "xaeroworldmap"
   },
   "lite": {
+    "mods/asyncparticles.pw.toml": "asyncparticles",
     "mods/autowalker.pw.toml": "duperautowalk",
     "mods/balm.pw.toml": "balm",
     "mods/brightlamps-2.4.1.jar": "brightlamps",

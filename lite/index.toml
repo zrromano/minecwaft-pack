@@ -6,6 +6,11 @@ hash = "2619ef20f762a6b1923ee2c33956c879ee6499c57d81af8b02505ca5807068c3"
 preserve = true
 
 [[files]]
+file = "config/asyncparticles/asyncparticles.json"
+hash = "d54db222a7c693774d62cec8fc1668911ef494671f5ec98928338748c7f58aba"
+preserve = true
+
+[[files]]
 file = "config/autotools/general.json"
 hash = "b180630f55a00b5f28ff89cfddd16bdb99c62eaf0840d6e5be7214c1c7f4a587"
 preserve = true
@@ -175,7 +180,7 @@ preserve = true
 
 [[files]]
 file = "config/packsettings.json"
-hash = "3a33ae7ee123a47efdb112094abfb4224fe008128bbbeb58d6b2aa4770d26e7c"
+hash = "ff95c8ccc2078c20b02fb18f5dd9a6d224cd1c37ff7c5f627db7f7e8ce4cf327"
 
 [[files]]
 file = "config/particlerain/config.json"
@@ -341,6 +346,11 @@ preserve = true
 file = "config/xaeropatreon.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 preserve = true
+
+[[files]]
+file = "mods/asyncparticles.pw.toml"
+hash = "9c2877cfeaaa9afc4ed6859492b6f80d9f4f25542d7673e1303ec06f203052af"
+metafile = true
 
 [[files]]
 file = "mods/autowalker.pw.toml"
