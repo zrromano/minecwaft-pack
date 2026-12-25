@@ -6,8 +6,12 @@ hash = "2619ef20f762a6b1923ee2c33956c879ee6499c57d81af8b02505ca5807068c3"
 preserve = true
 
 [[files]]
+file = "config/asyncparticles/asyncparticles-mixin.properties"
+hash = "e32bd6b2cee9ce3ac35518fa21d2efbf23ed64e22d88c9345f4818cd9d910cd6"
+
+[[files]]
 file = "config/asyncparticles/asyncparticles.json"
-hash = "d54db222a7c693774d62cec8fc1668911ef494671f5ec98928338748c7f58aba"
+hash = "2c34ca5c2a46457028dfcabe216bb4b371fe300817ac4b8ccaf3036047d04e02"
 preserve = true
 
 [[files]]
