@@ -455,6 +455,10 @@ hash = "41525bd892196b797a3e00ff13e49466fa5a8aa2a204301e6c31be4073f885fd"
 metafile = true
 
 [[files]]
+file = "mods/ipntweaks-1.0.0.jar"
+hash = "9259f4ed3a0ee1e32620931b416eb4c524be5e2493afcd5e22346d5a78158c6a"
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "48d5aa06142b4671b8e16191a93b44e5891522abe595d3ee8d48015717b89392"
 metafile = true

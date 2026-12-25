@@ -468,6 +468,10 @@ hash = "41525bd892196b797a3e00ff13e49466fa5a8aa2a204301e6c31be4073f885fd"
 metafile = true
 
 [[files]]
+file = "mods/ipntweaks-1.0.0.jar"
+hash = "9259f4ed3a0ee1e32620931b416eb4c524be5e2493afcd5e22346d5a78158c6a"
+
+[[files]]
 file = "mods/iris-neoforge-1.12.4-snapshot+mc26.4-local.jar"
 hash = "b46de85482ea0c78639da58e8ed546b2fb53964bccc7ecf249a2bf0ea32e2d90"
 
