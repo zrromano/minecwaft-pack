@@ -572,6 +572,10 @@ file = "mods/weatherreach-1.1.0.jar"
 hash = "196f0dce2f99d8873d5b171509c2a0af25b5eccea20d617d809c99de2f85bb98"
 
 [[files]]
+file = "mods/worldmaptweaks-1.0.0.jar"
+hash = "219f768a3f3f121e2e91cbd6ae9fae7c1b103e7286d1e7e0eefae7d5df7b4d7c"
+
+[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "e64daf7d7bc9ca2678a955fa59be1c50c5703788182e9c6a84dc094ec9679458"
 metafile = true
