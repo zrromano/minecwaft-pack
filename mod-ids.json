@@ -26,6 +26,7 @@
     "trashslot"
   ],
   "full": {
+    "mods/asyncparticles.pw.toml": "asyncparticles",
     "mods/autowalker.pw.toml": "duperautowalk",
     "mods/balm.pw.toml": "balm",
     "mods/brightlamps-2.4.0.jar": "brightlamps",

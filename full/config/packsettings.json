@@ -82,6 +82,11 @@
         "client.advanced.graphics.fog.heightFog.heightFogEnd": "\"0.6\""
       }
     },
+    "config/asyncparticles/asyncparticles.json": {
+      "set": {
+        "particle.cullUnderwaterParticleType": false
+      }
+    },
     "config/particlerain/config.json": {
       "set": {
         "perf.particleAmount": 3000,
