@@ -90,6 +90,11 @@ hash = "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
 preserve = true
 
 [[files]]
+file = "config/ipntweaks.json"
+hash = "68ae7b1227f9ebb22ae4049ed964d8dfc57bbb3d2939e467d047a18d44e61ff1"
+preserve = true
+
+[[files]]
 file = "config/iris-excluded.json"
 hash = "ed6016561d62f9cb2447362594aa0c5d999eefac429fc29206b5eefb7c7e1dda"
 
@@ -622,7 +627,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "9e392aecc08cdfd61c2784f5ebd3af4c2daa110c732c4d748399933c43f72018"
+hash = "7dfd69a5fa31e6396194efc7313e84fc8c3a143e0c004364360f45f3fcc90fbf"
 preserve = true
 
 [[files]]

@@ -90,6 +90,11 @@ hash = "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
 preserve = true
 
 [[files]]
+file = "config/ipntweaks.json"
+hash = "68ae7b1227f9ebb22ae4049ed964d8dfc57bbb3d2939e467d047a18d44e61ff1"
+preserve = true
+
+[[files]]
 file = "config/jei/blacklist.json"
 hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 preserve = true
@@ -605,7 +610,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "053df498205668a5944891a99de1a0f9e9470da41bbd42048208819904f7cf41"
+hash = "435940c5816e85aff4b45783658529b00fe8923e4254887f2b1c3a33618a8265"
 preserve = true
 
 [[files]]

@@ -227,6 +227,8 @@ key_gui.xaero_minimap_settings:key.keyboard.y
 key_gui.xaero_minimap_server_profiles:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown
 key_key.entityculling.toggleBoxes:key.keyboard.unknown
+key_key.ipntweaks.switch:key.keyboard.v
+key_key.ipntweaks.list:key.keyboard.v:SHIFT
 key_key.proplacer.fast_placement:key.keyboard.p
 key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
