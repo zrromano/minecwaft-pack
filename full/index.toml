@@ -91,7 +91,7 @@ preserve = true
 
 [[files]]
 file = "config/ipntweaks.json"
-hash = "68ae7b1227f9ebb22ae4049ed964d8dfc57bbb3d2939e467d047a18d44e61ff1"
+hash = "4d71f5855737ff41ac1c805b7dfbabf114ca948f8e8bf4fc3237629c21a8e8b2"
 preserve = true
 
 [[files]]
@@ -198,7 +198,7 @@ preserve = true
 
 [[files]]
 file = "config/packsettings.json"
-hash = "a43ed8896a35490d4484b81c2106251699b8917f7cd37edfd429ab5cd5753878"
+hash = "d4a326c8e4ad65842d44f71641115cf6efc5003346df79fbcdc3bb169f3796e4"
 
 [[files]]
 file = "config/particlerain/config.json"
@@ -627,7 +627,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "7dfd69a5fa31e6396194efc7313e84fc8c3a143e0c004364360f45f3fcc90fbf"
+hash = "1b256097622466246afe8b3cd5dd70db5bfeb34c252d8c334156c0444c861484"
 preserve = true
 
 [[files]]
