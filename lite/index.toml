@@ -537,8 +537,8 @@ file = "mods/particleraintweaks-1.3.0.jar"
 hash = "cf7cff9ccf2f7d8b380bdc77f89e508ec756433d04a2d5ec29a183c6596873de"
 
 [[files]]
-file = "mods/pathenchanter-0.1.2.jar"
-hash = "7c4b97e5446bb39fe89af3aa0e5fd239002db1b6ee164df99c273206dc7ba0ad"
+file = "mods/pathenchanter-0.1.3.jar"
+hash = "dd5c9894252e0f5534de62ad5fa9317e6816fc653356c55507b7eff1d9d68a27"
 
 [[files]]
 file = "mods/pausestasis-1.0.1.jar"
