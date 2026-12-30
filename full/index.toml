@@ -439,11 +439,6 @@ hash = "13fdebd2aa65f2bb3b37bfef03686b975bf4e1bc37bfb9674566bf9b59eeae19"
 metafile = true
 
 [[files]]
-file = "mods/easy-magic.pw.toml"
-hash = "2df8196c3e748efb045beead750f377963e0fb801464e2af5a6c380a0673d3bc"
-metafile = true
-
-[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "012419327612ba137b161f66fbba91663de8c21fd06336483f74b1f645bfd572"
 metafile = true
@@ -557,6 +552,10 @@ metafile = true
 [[files]]
 file = "mods/particleraintweaks-1.3.0.jar"
 hash = "cf7cff9ccf2f7d8b380bdc77f89e508ec756433d04a2d5ec29a183c6596873de"
+
+[[files]]
+file = "mods/pathenchanter-0.1.0.jar"
+hash = "353de55a93a360ba71308a0531023000f65237af2faf9f26baa2108b2f27e311"
 
 [[files]]
 file = "mods/pausestasis-1.0.1.jar"
