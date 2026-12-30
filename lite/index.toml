@@ -6,6 +6,11 @@ hash = "2619ef20f762a6b1923ee2c33956c879ee6499c57d81af8b02505ca5807068c3"
 preserve = true
 
 [[files]]
+file = "config/appleskin-client.toml"
+hash = "a6e0bc9fe02754d066d20c227f03d98579f4f405226ac82383b62bc76cbc8448"
+preserve = true
+
+[[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
 hash = "e32bd6b2cee9ce3ac35518fa21d2efbf23ed64e22d88c9345f4818cd9d910cd6"
 
@@ -618,7 +623,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "da9439a19cfe9955eb057f9fff1308064ee76af2504df4c1a65ac747d6af5167"
+hash = "72f954ed478aa1c23cfb3dbb0a37c54050a8b0092e34ddb037a04693f23e391a"
 preserve = true
 
 [[files]]
