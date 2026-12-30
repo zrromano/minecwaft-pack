@@ -357,6 +357,10 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 preserve = true
 
 [[files]]
+file = "mods/appleskin-3.0.10-port.1+mc26.4.jar"
+hash = "6d7d8704e3c32839e78df7ee3e195530e6acdee0880356bb6d0abca065ce8d43"
+
+[[files]]
 file = "mods/asyncparticles.pw.toml"
 hash = "9c2877cfeaaa9afc4ed6859492b6f80d9f4f25542d7673e1303ec06f203052af"
 metafile = true
@@ -515,6 +519,11 @@ file = "mods/packsettings-1.0.0.jar"
 hash = "1fd02ac03e3f95026b2f9b6c20a3967b4f15c07162c43364043556b38bb22c01"
 
 [[files]]
+file = "mods/papyrus-config-lib.pw.toml"
+hash = "754b0523a0b14bd8697bf2fda8a37b68a15c07f829c9c8260232196053736fed"
+metafile = true
+
+[[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "0b782970a7535e5eaa576b091c9a913358ae2261604ad9eea0d884bc4b358ead"
 metafile = true
@@ -562,11 +571,6 @@ metafile = true
 [[files]]
 file = "mods/soundphysicstweaks-2.9.1.jar"
 hash = "225332accc18ad761f93977bdf2d6165b4afbadbeee420b2509bf5608a8b8aa8"
-
-[[files]]
-file = "mods/supermartijn642s-config-lib.pw.toml"
-hash = "53b653aab40e64982eeac56d33fd1610811bf66849ba712b0dafc7a6b6ab1846"
-metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
