@@ -425,8 +425,8 @@ hash = "2b2d4a5b806240e7cee36dd326a234a3d2c9a4494f661adcbd9a50ef92306149"
 metafile = true
 
 [[files]]
-file = "mods/dynamicweather-3.55.0.jar"
-hash = "d8de52f46dedeb69e5953aa5bb08ba81ded532d6ec50401abf01fdfbeada9a7a"
+file = "mods/dynamicweather-3.55.1.jar"
+hash = "d903dcb5dcde69337a40741d37433984e290884dab20721513496ba89ca7f20a"
 
 [[files]]
 file = "mods/easy-anvils.pw.toml"
@@ -458,8 +458,8 @@ hash = "ecd9e70faca5584f8cb488905c333f9eeef03193674f03692a7bb32f1283fcdc"
 metafile = true
 
 [[files]]
-file = "mods/flightenchant-1.2.0.jar"
-hash = "97f96e12b0a1d6ce4a8c0d3087e59e143360a55b0340d00a1351a6512732419d"
+file = "mods/flightenchant-1.3.0.jar"
+hash = "4bb6b076c97299dcf1236d6bd12f81ddc91543b437f30dc8ce1893d3787980a2"
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
