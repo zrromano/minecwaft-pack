@@ -421,8 +421,8 @@ hash = "2b2d4a5b806240e7cee36dd326a234a3d2c9a4494f661adcbd9a50ef92306149"
 metafile = true
 
 [[files]]
-file = "mods/dynamicweather-3.59.0.jar"
-hash = "ac6981997779c7380869cea7c555354e6f42dfeea5c6413dd36e842d43f7b90a"
+file = "mods/dynamicweather-3.60.0.jar"
+hash = "4a90cc415739293e05ec1792041f8b6af92586c1c72f32b8d49a83f11efaf8bc"
 
 [[files]]
 file = "mods/easy-anvils.pw.toml"
@@ -481,8 +481,8 @@ file = "mods/jeirecipebook-1.3.0.jar"
 hash = "c576685d48b17fa734a98080328a977906772ab8542a5d6d0981c3bf3874d02d"
 
 [[files]]
-file = "mods/jukeboxcatchup-1.1.0.jar"
-hash = "94a3013bbe9205808918a6793b64d5ad77c86666ce8aefd078edf644267d280b"
+file = "mods/jukeboxcatchup-1.2.0.jar"
+hash = "0dff8b91195ed158ff97b36284298cbd2e8097406fd9e125d85ee7bc5eb2a028"
 
 [[files]]
 file = "mods/just-hammers.pw.toml"
