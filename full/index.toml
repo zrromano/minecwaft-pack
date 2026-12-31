@@ -594,8 +594,8 @@ hash = "c952bac88ee752839eb3a79478841fc16211afb37bc5c997e69687e918b39467"
 metafile = true
 
 [[files]]
-file = "mods/soundphysicstweaks-2.9.1.jar"
-hash = "225332accc18ad761f93977bdf2d6165b4afbadbeee420b2509bf5608a8b8aa8"
+file = "mods/soundphysicstweaks-2.9.2.jar"
+hash = "c2bbb6efeb1914f2bbafe0d2eddaaae4234f66baab594b44274eebbe17a13fd8"
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
