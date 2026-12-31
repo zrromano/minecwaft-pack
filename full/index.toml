@@ -467,8 +467,8 @@ hash = "b384568b33964bebad8956e28064c1475cedea52bdd2fdc5171e82788fee47b2"
 metafile = true
 
 [[files]]
-file = "mods/ilikevanillatweaks-1.36.1.jar"
-hash = "32cc3a332b070dbe06b3ca9809d4a2ea3ad6357cdf75eb2feb6cd15cc8f6b005"
+file = "mods/ilikevanillatweaks-1.36.2.jar"
+hash = "7cc2c1bbdd900d36a188c6a583c3c976f78bf2439732913c09fe5588620cdf37"
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
