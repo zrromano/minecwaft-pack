@@ -1,14 +1,12 @@
 # Minecwaft pack
 
-The client packs for the Minecwaft server, in [packwiz](https://packwiz.infra.link/) format:
-
-- `full/`: the full client.
-- `lite/`: the same mods without shaders, with their heavier settings turned down, for less powerful computers.
+The client pack for the Minecwaft server, in [packwiz](https://packwiz.infra.link/) format, in `full/`.
 
 Players import a Prism Launcher instance from the server's owner once. Before each launch it runs
 [packwiz-installer](https://github.com/packwiz/packwiz-installer) (MIT), which brings the instance up to date with
-its pack. Settings follow the server owner's, apart from personal ones, such as controls, volume and video settings:
-those are installed once as starting values and are then the player's own.
+the pack. Settings follow the server owner's, apart from personal ones, such as controls, volume and video settings:
+those are installed once as starting values and are then the player's own. Each player picks one of three profiles,
+Full, Mid or Lite, for how much of their computer the game takes.
 
 ## Where the files come from
 
