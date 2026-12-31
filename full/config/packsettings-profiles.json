@@ -1,0 +1,113 @@
+{
+  "profiles": {
+    "Full": {
+      "memory": 8
+    },
+    "Mid": {
+      "memory": 6,
+      "set": {
+        "options.txt": {
+          "renderDistance": "10"
+        },
+        "shaderpacks/I Like Vanilla v1.5.0b.zip.txt": {
+          "CLOUDS_QUALITY": "6",
+          "shadowDistance": "128.0",
+          "shadowMapResolution": "768",
+          "SHADOW_FILTERING": "2",
+          "ENTITY_SHADOWS_ENABLED": "0",
+          "BLOCK_ENTITY_SHADOWS_ENABLED": "0",
+          "COLORED_SHADOWS_ENABLED": "0",
+          "SHADOWS_ON_TRANSPARENTS": "0",
+          "REFLECTIONS_RENDER_SCALE": "0.4",
+          "REFLECTION_ITERATIONS": "40",
+          "AO_QUALITY": "2",
+          "VOL_SUNRAYS_ENABLED": "0",
+          "GLASS_REFRACTION": "0.0"
+        },
+        "config/DistantHorizons.toml": {
+          "client.advanced.graphics.quality.lodChunkRenderDistanceRadius": "128",
+          "client.advanced.graphics.quality.horizontalQuality": "\"LOW\"",
+          "common.multiThreading.numberOfThreads": "4"
+        },
+        "config/particlerain/config.json": {
+          "perf.particleAmount": 2000,
+          "perf.particleDistance": 20
+        }
+      }
+    },
+    "Lite": {
+      "memory": 4,
+      "set": {
+        "options.txt": {
+          "renderDistance": "8",
+          "particles": "1",
+          "cutoutLeaves": "false",
+          "weatherRadius": "10"
+        },
+        "config/iris.properties": {
+          "enableShaders": "false"
+        },
+        "config/DistantHorizons.toml": {
+          "client.advanced.graphics.quality.lodChunkRenderDistanceRadius": "64",
+          "client.advanced.graphics.quality.horizontalQuality": "\"LOW\"",
+          "common.multiThreading.numberOfThreads": "4"
+        },
+        "config/sound_physics_remastered/soundphysics.properties": {
+          "environment_evaluation_ray_count": "16",
+          "max_occlusion_rays": "8"
+        },
+        "config/soundphysicstweaks.json": {
+          "rayCount": 48,
+          "rayBounces": 24
+        },
+        "config/particlerain/config.json": {
+          "perf.particleAmount": 1200,
+          "perf.particleDistance": 16
+        }
+      }
+    }
+  },
+  "full": {
+    "options.txt": {
+      "renderDistance": "32",
+      "particles": "0",
+      "cutoutLeaves": "true",
+      "weatherRadius": "10"
+    },
+    "shaderpacks/I Like Vanilla v1.5.0b.zip.txt": {
+      "CLOUDS_QUALITY": "16",
+      "shadowDistance": "192.0",
+      "shadowMapResolution": null,
+      "SHADOW_FILTERING": null,
+      "ENTITY_SHADOWS_ENABLED": null,
+      "BLOCK_ENTITY_SHADOWS_ENABLED": null,
+      "COLORED_SHADOWS_ENABLED": null,
+      "SHADOWS_ON_TRANSPARENTS": null,
+      "REFLECTIONS_RENDER_SCALE": null,
+      "REFLECTION_ITERATIONS": "45",
+      "AO_QUALITY": null,
+      "VOL_SUNRAYS_ENABLED": null,
+      "GLASS_REFRACTION": "0.1"
+    },
+    "config/DistantHorizons.toml": {
+      "client.advanced.graphics.quality.lodChunkRenderDistanceRadius": "224",
+      "client.advanced.graphics.quality.horizontalQuality": "\"MEDIUM\"",
+      "common.multiThreading.numberOfThreads": "10"
+    },
+    "config/particlerain/config.json": {
+      "perf.particleAmount": 3000,
+      "perf.particleDistance": 24
+    },
+    "config/iris.properties": {
+      "enableShaders": "true"
+    },
+    "config/sound_physics_remastered/soundphysics.properties": {
+      "environment_evaluation_ray_count": "24",
+      "max_occlusion_rays": "16"
+    },
+    "config/soundphysicstweaks.json": {
+      "rayCount": 64,
+      "rayBounces": 32
+    }
+  }
+}

@@ -1,9 +1,7 @@
 {
   "files": {
     "options.txt": {
-      "set": {
-        "weatherRadius": "10"
-      },
+      "set": {},
       "lists": {
         "resourcePacks": [
           "vanilla",
@@ -90,7 +88,6 @@
     },
     "config/particlerain/config.json": {
       "set": {
-        "perf.particleAmount": 3000,
         "perf.particleStormDensity": 1.5,
         "perf.surfaceRange": 100,
         "wind.strength": 0.03,

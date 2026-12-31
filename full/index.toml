@@ -202,8 +202,12 @@ hash = "581d7b0b184d7ae435525131cc402f27d823ef2d93e46f0a8fa5a6fbdea1c439"
 preserve = true
 
 [[files]]
+file = "config/packsettings-profiles.json"
+hash = "204c8e3cf9be03e4ae2dada57abf3c7b6e07a041b1727aea3ea6d3db79f9bf20"
+
+[[files]]
 file = "config/packsettings.json"
-hash = "d4a326c8e4ad65842d44f71641115cf6efc5003346df79fbcdc3bb169f3796e4"
+hash = "7848b2f98a1be9f28c9aa5e9db6e86f147f5159947f09227d8f15419765bf96a"
 
 [[files]]
 file = "config/particlerain/config.json"
@@ -540,8 +544,8 @@ hash = "56f2303a005cf0e30bfaf7e0be3d66c27df8992472ab6bbec7b1180413d69091"
 metafile = true
 
 [[files]]
-file = "mods/packsettings-1.1.0.jar"
-hash = "5669592e9831e8a6c1e8dc3b04c6d4eedd45259d4e5aedc58908a7dc257ab5ad"
+file = "mods/packsettings-1.2.0.jar"
+hash = "252b603b88e409993f014aad7514b36881fbcd8888f34ce655c9928a2f32615b"
 
 [[files]]
 file = "mods/papyrus-config-lib.pw.toml"
@@ -569,6 +573,10 @@ hash = "091a0159623dd815eff8c1f6f8922dfa8e5d819ca6bc044874c663785380a363"
 file = "mods/pro-placer.pw.toml"
 hash = "315f3157de78495fb8d0293ae062e62dfa3e5f3254330d5c43c2ab6e7923f7a8"
 metafile = true
+
+[[files]]
+file = "mods/profiles-1.1.0.jar"
+hash = "5adc1498d09a61459cd8b969a98f8f9717aed76981ed8d8bac7772882bc94c39"
 
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
