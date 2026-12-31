@@ -519,8 +519,8 @@ hash = "56f2303a005cf0e30bfaf7e0be3d66c27df8992472ab6bbec7b1180413d69091"
 metafile = true
 
 [[files]]
-file = "mods/packsettings-1.0.0.jar"
-hash = "1fd02ac03e3f95026b2f9b6c20a3967b4f15c07162c43364043556b38bb22c01"
+file = "mods/packsettings-1.1.0.jar"
+hash = "5669592e9831e8a6c1e8dc3b04c6d4eedd45259d4e5aedc58908a7dc257ab5ad"
 
 [[files]]
 file = "mods/papyrus-config-lib.pw.toml"
