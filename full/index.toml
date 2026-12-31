@@ -207,7 +207,7 @@ hash = "d4a326c8e4ad65842d44f71641115cf6efc5003346df79fbcdc3bb169f3796e4"
 
 [[files]]
 file = "config/particlerain/config.json"
-hash = "d94b520e117d8da88ce211c6c0f4c8cf8ba62d284082639aa5352011f103dc9d"
+hash = "d48bb3174ef7b6adfa3d1bef119eb86654a0bfe6770c377d4062a2ebb9063c04"
 preserve = true
 
 [[files]]
