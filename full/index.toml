@@ -258,7 +258,7 @@ hash = "efe3d9b5769a700c41bec3d45e5824b8e142efcee79e6cbedf126fb9afd588ff"
 
 [[files]]
 file = "config/soundphysicstweaks.json"
-hash = "7c3fd8897c4ed11f1385c4cbe65337769dd063e497f33909b2cdbfef2d02f15c"
+hash = "f39db1bcd4dcbfda11953ee0b83a103e326fc69bb0123e4a3bd5feefac1e7a2b"
 
 [[files]]
 file = "config/todolist-h2.json"

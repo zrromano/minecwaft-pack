@@ -1,8 +1,10 @@
 {
   "rayCount": 64,
   "rayBounces": 32,
+  "musicDirections": 4,
   "distanceByPath": true,
   "pathFullAt": 32.0,
   "silentBehind": 5.0,
-  "occlusionSmoothing": 0.25
+  "occlusionSmoothing": 0.25,
+  "smoothFade": true
 }
