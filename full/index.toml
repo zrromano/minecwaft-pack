@@ -520,6 +520,10 @@ hash = "a22fdebb29eb75d7da707dd4a713289145c947ecafeeb2c002754ec00b053538"
 metafile = true
 
 [[files]]
+file = "mods/librarian-1.0.0.jar"
+hash = "ecd6a4df1c484c253cec8fabcb6c016b045518cd0e2bba82dd0f44ffd9d0e10e"
+
+[[files]]
 file = "mods/logoutchunk-1.1.0.jar"
 hash = "f0ab4c00a56012e9eca996cc803c4ecdad42391ca4bef4c78f8b7b632c757cbc"
 
