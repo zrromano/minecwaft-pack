@@ -1,0 +1,13 @@
+name = "TeamTasks: TodoList"
+filename = "todolist-neoforge-26.4-1.4.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RcGBxDyt/versions/5c6FuCh8/todolist-neoforge-26.4-1.4.4.jar"
+hash-format = "sha512"
+hash = "42d562cbef5355185f557c5ca59b45e41a3f1c26312d9027d7549f5e34c5669f0dfd58099383408a52a3db09ae4c992c14a645616f7840add18a21d1099bbaf8"
+
+[update]
+[update.modrinth]
+mod-id = "RcGBxDyt"
+version = "5c6FuCh8"

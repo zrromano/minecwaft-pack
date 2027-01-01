@@ -619,8 +619,9 @@ hash = "86aa6a4624794a0e6b17643ad01f90d09265a674fed72253cc3c4705e806773b"
 metafile = true
 
 [[files]]
-file = "mods/todolist-neoforge-26.4-1.4.3-mc26.4.jar"
-hash = "e17bcd11ec9d00a25286cb90286b798edfc495b3aac240bd95817539432fd4b6"
+file = "mods/todolist.pw.toml"
+hash = "28e27110fdcc43a46d6215bad2617213273f3290ccdfb760a446a07dd87e6bb8"
+metafile = true
 
 [[files]]
 file = "mods/todolisttweaks-1.0.0.jar"
