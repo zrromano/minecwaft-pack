@@ -443,8 +443,8 @@ hash = "13fdebd2aa65f2bb3b37bfef03686b975bf4e1bc37bfb9674566bf9b59eeae19"
 metafile = true
 
 [[files]]
-file = "mods/eighthours-1.2.1.jar"
-hash = "2fd83345977cb7007e708c49b64921f70a3a401a60eaca3f3296c35542abca63"
+file = "mods/eighthours-1.3.0.jar"
+hash = "9fb954238fe12fadfde209967a62db680396703e1ebd37b300606257f8fae651"
 
 [[files]]
 file = "mods/entityculling.pw.toml"
