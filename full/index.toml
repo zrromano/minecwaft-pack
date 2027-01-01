@@ -135,7 +135,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "c64e5a0f42b9148b9dcf16bb80b098c7dfa45813033e3b34a5f41a3ef57f12cb"
+hash = "b07a9ecdb8be3592c0320b44ed68e5ac77f5105e87cbf5cdf0a76e1b47bf3dae"
 preserve = true
 
 [[files]]
@@ -254,7 +254,7 @@ hash = "f3af32fec95fcc367a169637d21e70cf071b63e717d83fc6406168c79721b789"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "a615af6b9a4c30cc9fdcababbdaa0afbf6df101092083d7475cceacae9f9c963"
+hash = "408791b6d6f2b2382f1bd59832950f9d54daceaaae5b99843f97b0f4773fab6a"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -479,8 +479,8 @@ hash = "b384568b33964bebad8956e28064c1475cedea52bdd2fdc5171e82788fee47b2"
 metafile = true
 
 [[files]]
-file = "mods/ilikevanillatweaks-1.39.2.jar"
-hash = "2bdb086692bb1fccf9fa7cd2a8ce90bfb551f214aaaa00c32774a93f7a77f663"
+file = "mods/ilikevanillatweaks-1.39.4.jar"
+hash = "2cdf37762116fada87c122407a7da3b1ef3759f9a8832b4ec1451f0a014fffa9"
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
@@ -547,8 +547,8 @@ hash = "8e73205797f09ad7acfc1f7f6a0583e5e91f35c15d96ebe9ba9752afc9d8aac3"
 metafile = true
 
 [[files]]
-file = "mods/modguide-1.0.7.jar"
-hash = "9fd835850c0dbcde314d3d84d47ce16ece318d809a995b8b34fa282a9157698b"
+file = "mods/modguide-1.0.9.jar"
+hash = "75588704577fde30dca020b9ea3a5464a8641bd61b4ff2f6de60bb2daa0b415f"
 
 [[files]]
 file = "mods/nanite-library.pw.toml"
@@ -668,7 +668,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "8e3e1b32cb11294d70fd42aa6d399b6a35569b75981e5c0986583267df61fe6d"
+hash = "46ee6fb948389af10725319dbe7fb8e8466ed78507ce48dfbed4d58384caacad"
 preserve = true
 
 [[files]]
