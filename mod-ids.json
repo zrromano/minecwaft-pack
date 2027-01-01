@@ -1,6 +1,5 @@
 {
   "bothSides": [
-    "appleskin",
     "balm",
     "beatenpath",
     "brightlamps",
@@ -29,11 +28,11 @@
     "stargazer",
     "supermartijn642configlib",
     "supermartijn642corelib",
+    "threemeals",
     "trashslot",
     "treadwater"
   ],
   "full": {
-    "mods/appleskin-3.0.10-port.1+mc26.4.jar": "appleskin",
     "mods/asyncparticles.pw.toml": "asyncparticles",
     "mods/autowalker.pw.toml": "duperautowalk",
     "mods/balm.pw.toml": "balm",
@@ -52,7 +51,7 @@
     "mods/eighthours-1.3.4.jar": "eighthours",
     "mods/entityculling.pw.toml": "entityculling",
     "mods/extreme_sound_muffler.pw.toml": "extremesoundmuffler",
-    "mods/feeding-trough-1.2.1.jar": "feeding_trough_mod",
+    "mods/feeding-trough-1.3.0.jar": "feeding_trough_mod",
     "mods/ferrite-core.pw.toml": "ferritecore",
     "mods/flightenchant-1.3.0.jar": "flightenchant",
     "mods/fusion-connected-textures.pw.toml": "fusion",
@@ -88,8 +87,9 @@
     "mods/sodium.pw.toml": "sodium",
     "mods/sound-physics-remastered.pw.toml": "sound_physics_remastered",
     "mods/soundphysicstweaks-2.10.0.jar": "soundphysicstweaks",
-    "mods/stargazer-1.1.2.jar": "stargazer",
+    "mods/stargazer-1.2.0.jar": "stargazer",
     "mods/supermartijn642s-core-lib.pw.toml": "supermartijn642corelib",
+    "mods/threemeals-1.0.0.jar": "threemeals",
     "mods/todolist.pw.toml": "todolist",
     "mods/todolisttweaks-1.0.0.jar": "todolisttweaks",
     "mods/trashslot.pw.toml": "trashslot",
