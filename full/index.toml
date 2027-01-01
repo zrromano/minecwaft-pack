@@ -434,8 +434,8 @@ hash = "2b2d4a5b806240e7cee36dd326a234a3d2c9a4494f661adcbd9a50ef92306149"
 metafile = true
 
 [[files]]
-file = "mods/dynamicweather-3.69.1.jar"
-hash = "b59bd6f966cb5ac44bf8c02df9d8432f18faa5ced0be7ade09c975a8003c9fac"
+file = "mods/dynamicweather-3.70.0.jar"
+hash = "8d1be396bd3fecf41ab7806a75bb44585e825714bfe2f87eadaf273a0012e37b"
 
 [[files]]
 file = "mods/easy-anvils.pw.toml"
