@@ -7,8 +7,7 @@ preserve = true
 
 [[files]]
 file = "config/appleskin-client.toml"
-hash = "a6e0bc9fe02754d066d20c227f03d98579f4f405226ac82383b62bc76cbc8448"
-preserve = true
+hash = "0ee025799f6fe57b6bc9b53a208f42c4c2543aa3e9b9a9c183386207181102b7"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
