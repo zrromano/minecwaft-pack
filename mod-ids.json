@@ -67,6 +67,7 @@
     "mods/mezzconfig.pw.toml": "mezz_config",
     "mods/mezzconfiggui.pw.toml": "mezz_config_gui",
     "mods/minecraft_autotools.pw.toml": "autotools",
+    "mods/modguide-1.0.0.jar": "modguide",
     "mods/nanite-library.pw.toml": "nanitelibrary",
     "mods/packsettings-1.2.0.jar": "packsettings",
     "mods/papyrus-config-lib.pw.toml": "supermartijn642configlib",
