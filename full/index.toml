@@ -434,8 +434,8 @@ hash = "2b2d4a5b806240e7cee36dd326a234a3d2c9a4494f661adcbd9a50ef92306149"
 metafile = true
 
 [[files]]
-file = "mods/dynamicweather-3.69.0.jar"
-hash = "70b9a24d0f2494d72760ac88bf100634faf6df652cee969eb8745bcc226ce01f"
+file = "mods/dynamicweather-3.69.1.jar"
+hash = "b59bd6f966cb5ac44bf8c02df9d8432f18faa5ced0be7ade09c975a8003c9fac"
 
 [[files]]
 file = "mods/easy-anvils.pw.toml"
@@ -570,8 +570,8 @@ file = "mods/particleraintweaks-1.3.0.jar"
 hash = "cf7cff9ccf2f7d8b380bdc77f89e508ec756433d04a2d5ec29a183c6596873de"
 
 [[files]]
-file = "mods/pathenchanter-0.2.0.jar"
-hash = "3bfef3d74f101cedb36ff6e25aad0176fdd4c7d171870176332d4782dcaed542"
+file = "mods/pathenchanter-0.3.0.jar"
+hash = "27976d3234c9403eefa282d66238f4deea0abacefe686fdf2e29fca911b92111"
 
 [[files]]
 file = "mods/pausestasis-1.0.1.jar"
@@ -616,6 +616,10 @@ metafile = true
 [[files]]
 file = "mods/soundphysicstweaks-2.10.0.jar"
 hash = "5580f1bf2218e4d498374de22683e623ee510a42ddfc410202487f60bc4d2ca5"
+
+[[files]]
+file = "mods/stargazer-1.0.0.jar"
+hash = "4c88d0cb8160e070bb8bcff1a8c02e5e8ed17a2d2cf19e79a29ec065c878c724"
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
