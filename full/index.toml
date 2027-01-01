@@ -6,10 +6,6 @@ hash = "2b028b927e85a68bb919a5690f6acf60913f7104f7f75841188bff6e9d190ea6"
 preserve = true
 
 [[files]]
-file = "config/appleskin-client.toml"
-hash = "0ee025799f6fe57b6bc9b53a208f42c4c2543aa3e9b9a9c183386207181102b7"
-
-[[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
 hash = "e32bd6b2cee9ce3ac35518fa21d2efbf23ed64e22d88c9345f4818cd9d910cd6"
 
