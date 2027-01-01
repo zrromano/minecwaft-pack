@@ -645,8 +645,8 @@ hash = "f78919001dd7af51b72abb3dee2b1906af7170d67602460886f9e63507f5bcca"
 metafile = true
 
 [[files]]
-file = "mods/treadwater-1.0.1.jar"
-hash = "ccf85f3381333059f9916172d27012cc05aa64b7c20f8cac770dec4beded38d3"
+file = "mods/treadwater-1.1.0.jar"
+hash = "d66fcf172044cdd99d8f730acccd345ad8fe07fb01af2d37020425dbdc086ff6"
 
 [[files]]
 file = "mods/weatherreach-1.1.0.jar"
