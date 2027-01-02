@@ -626,8 +626,8 @@ hash = "86aa6a4624794a0e6b17643ad01f90d09265a674fed72253cc3c4705e806773b"
 metafile = true
 
 [[files]]
-file = "mods/threemeals-1.1.0.jar"
-hash = "4fb21248ad716b26917445c566569ff74553ed4ffea921d6517b5c3469032bfc"
+file = "mods/threemeals-1.2.0.jar"
+hash = "caaa1b260c936b92d9491388440eccf57be94a4622abbf4bd3d022e916995d3f"
 
 [[files]]
 file = "mods/todolist.pw.toml"
