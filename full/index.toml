@@ -438,8 +438,8 @@ hash = "13fdebd2aa65f2bb3b37bfef03686b975bf4e1bc37bfb9674566bf9b59eeae19"
 metafile = true
 
 [[files]]
-file = "mods/eighthours-1.4.0.jar"
-hash = "227cf8e1e7f8018c2d2659b10f02e35d8c55154ea61bbcd561044aafdc812c7b"
+file = "mods/eighthours-1.4.1.jar"
+hash = "7597d7b1e831f602eeae0abbc6ce74ce16387f25bc598b16ad732a43abf63aed"
 
 [[files]]
 file = "mods/entityculling.pw.toml"
@@ -484,8 +484,8 @@ hash = "41525bd892196b797a3e00ff13e49466fa5a8aa2a204301e6c31be4073f885fd"
 metafile = true
 
 [[files]]
-file = "mods/ipntweaks-1.1.1.jar"
-hash = "3184861b47cbd438d79157752a69ed11b0f49d5d6c66a9d1fe12c7c89442db43"
+file = "mods/ipntweaks-1.1.2.jar"
+hash = "d91f9f9d9b858f340e299f6581214897df5540de39cc41a41565ef2091d264f7"
 
 [[files]]
 file = "mods/iris-neoforge-1.12.4-snapshot+mc26.4-local.jar"
