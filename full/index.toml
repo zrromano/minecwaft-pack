@@ -474,8 +474,8 @@ hash = "b384568b33964bebad8956e28064c1475cedea52bdd2fdc5171e82788fee47b2"
 metafile = true
 
 [[files]]
-file = "mods/ilikevanillatweaks-1.41.0.jar"
-hash = "d9a2f41e7640a6599331641ffa96ecb65e3b3259cc0c03cc82ebca6efe4a023a"
+file = "mods/ilikevanillatweaks-1.41.1.jar"
+hash = "9b54405cf20b6d734de92d57491af72023d68b54e1f595ccdfd5c277d7287cd4"
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
@@ -542,8 +542,8 @@ hash = "8e73205797f09ad7acfc1f7f6a0583e5e91f35c15d96ebe9ba9752afc9d8aac3"
 metafile = true
 
 [[files]]
-file = "mods/modguide-1.1.9.jar"
-hash = "77e93a8d97f6baa020a641c385955bfdfea34699383f45629a471f3d947beda6"
+file = "mods/modguide-1.1.10.jar"
+hash = "3cb42ae64711f91b6784ebeafa6f8ae4ab8246a7789e1eff266bf1237cb2efd4"
 
 [[files]]
 file = "mods/nanite-library.pw.toml"
