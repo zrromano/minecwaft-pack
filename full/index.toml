@@ -130,7 +130,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "b07a9ecdb8be3592c0320b44ed68e5ac77f5105e87cbf5cdf0a76e1b47bf3dae"
+hash = "d91f339aaf4c4d53b2f2973054b7c36e5bdd3af8c5e9591893ddbc473e5b58c0"
 preserve = true
 
 [[files]]
@@ -145,7 +145,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "a9fd005cba365b337d2db215326756fc7df8ac9bfc5a5b23aedd957bd7740d67"
+hash = "38016210a1dd60546c15f035714389d41bfb74b4a795dc5c5f052025c40dfe1c"
 preserve = true
 
 [[files]]
@@ -538,8 +538,8 @@ hash = "8e73205797f09ad7acfc1f7f6a0583e5e91f35c15d96ebe9ba9752afc9d8aac3"
 metafile = true
 
 [[files]]
-file = "mods/modguide-1.1.0.jar"
-hash = "2a447f46ca84e6df1274302c2dfa2b6ca043dbf3513afa6d34edc20bc4dca780"
+file = "mods/modguide-1.1.1.jar"
+hash = "f9df1cc4e4c10bac1abc165358112acab1821d54829c847b1640dfc40e61fe6d"
 
 [[files]]
 file = "mods/nanite-library.pw.toml"
