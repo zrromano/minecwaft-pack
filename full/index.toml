@@ -411,6 +411,10 @@ file = "mods/damper-1.3.0.jar"
 hash = "b46f6c32c82bcb477987cb40637351b0493771bdd41dfd8bfad647e8237dee66"
 
 [[files]]
+file = "mods/deeppockets-1.0.0.jar"
+hash = "9052b713fd667f25dadc9e2501668373bb4ddca07b7cffd80a27659fe9e6eff7"
+
+[[files]]
 file = "mods/dispenserplacing-1.2.0.jar"
 hash = "844a2e00193c388a3d702f84554bc08be1e704f94b57c5509f245ea152dc36e3"
 
@@ -515,8 +519,8 @@ hash = "a22fdebb29eb75d7da707dd4a713289145c947ecafeeb2c002754ec00b053538"
 metafile = true
 
 [[files]]
-file = "mods/librarian-1.0.0.jar"
-hash = "ecd6a4df1c484c253cec8fabcb6c016b045518cd0e2bba82dd0f44ffd9d0e10e"
+file = "mods/librarian-1.1.0.jar"
+hash = "b0e2c30a77c5a3c30b955e869be5755b068a127a8bc55381732ee96a6aa26850"
 
 [[files]]
 file = "mods/logoutchunk-1.1.0.jar"
