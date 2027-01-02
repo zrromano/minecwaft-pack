@@ -81,7 +81,7 @@ preserve = true
 
 [[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json"
-hash = "81f50be6bd60e2aa9c7629aa749453ea95e2a8698b4071bae5dcb3eedd9021c4"
+hash = "671576f7b6c981990e79a0b259a7818303c101ff374044a2fd5b8e1e78a20d7b"
 preserve = true
 
 [[files]]
@@ -538,8 +538,8 @@ hash = "8e73205797f09ad7acfc1f7f6a0583e5e91f35c15d96ebe9ba9752afc9d8aac3"
 metafile = true
 
 [[files]]
-file = "mods/modguide-1.1.4.jar"
-hash = "713b9aad6e2b4ff29e3e7ed9fec7a269c85a10e9b30221e04fb5931f62c78b93"
+file = "mods/modguide-1.1.5.jar"
+hash = "9c282dd34af2bc29d939f6801df9101d99d03d3a8563639b2b37631ad50abbb6"
 
 [[files]]
 file = "mods/nanite-library.pw.toml"

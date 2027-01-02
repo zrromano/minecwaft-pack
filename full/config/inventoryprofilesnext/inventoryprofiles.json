@@ -13,7 +13,8 @@
     "GuiSettings": {
         "enable_profiles_ui": {
             "value": false
-        }
+        },
+        "continuous_crafting_saved_value": false
     },
     "LockedSlotsSettings": {
         "locked_slots_empty_hotbar_as_semi_locked": {
@@ -30,6 +31,12 @@
         "locked_slots_foreground_style": 3
     },
     "AutoRefillSettings": {
+        "refill_armor": {
+            "value": false
+        },
+        "refill_before_tool_break": {
+            "value": false
+        },
         "autorefill_blacklist": "minecraft:diamond_shovel",
         "tool_damage_threshold": 5,
         "auto_refill_enable_indicator_icons": {
@@ -40,6 +47,9 @@
         },
         "allow_break_for_non_enchanted": {
             "value": true
+        },
+        "visual_durability_notification": {
+            "value": false
         },
         "number_of_notifications": 1
     }
