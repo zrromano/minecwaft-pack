@@ -609,8 +609,8 @@ hash = "c952bac88ee752839eb3a79478841fc16211afb37bc5c997e69687e918b39467"
 metafile = true
 
 [[files]]
-file = "mods/soundphysicstweaks-2.10.0.jar"
-hash = "5580f1bf2218e4d498374de22683e623ee510a42ddfc410202487f60bc4d2ca5"
+file = "mods/soundphysicstweaks-2.11.0.jar"
+hash = "0d6d9e9e95281a8b811c16dca337cab9fed1ce56b4dda52f4b3665c3b095c2c1"
 
 [[files]]
 file = "mods/stargazer-1.3.0.jar"
