@@ -385,8 +385,8 @@ hash = "72f97713af7726f5c19541fa5ea9f5b6e2025c0fff3f3ded0bf14f543465189b"
 metafile = true
 
 [[files]]
-file = "mods/beatenpath-1.0.0.jar"
-hash = "a43f508924abb8a1bbebac1d11b5cd409b903639af51e9a0b7491033bab9447d"
+file = "mods/beatenpath-1.1.0.jar"
+hash = "217a035e2e7ab907e4c39fc794a093cfc002c1e1433c7d4cfef33f7a7d2f345e"
 
 [[files]]
 file = "mods/brightlamps-2.4.3.jar"
