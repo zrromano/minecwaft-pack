@@ -452,8 +452,8 @@ hash = "c285070ef0794d2675f88c809578fd7a4f2c2d16f0b95c0fc61164e413dc2e5c"
 metafile = true
 
 [[files]]
-file = "mods/feeding-trough-1.3.0.jar"
-hash = "c250ec9a1ca11ae2ded080a4b1cd35b91f6eeb3b34bc99a68d56ae10f540a014"
+file = "mods/feeding-trough-1.4.0.jar"
+hash = "b3afa1364638d0c7a931accbc5aa9b2c3e7eacb7827dc782db043cde0ec8802f"
 
 [[files]]
 file = "mods/ferrite-core.pw.toml"
@@ -461,8 +461,8 @@ hash = "ecd9e70faca5584f8cb488905c333f9eeef03193674f03692a7bb32f1283fcdc"
 metafile = true
 
 [[files]]
-file = "mods/flightenchant-1.3.0.jar"
-hash = "4bb6b076c97299dcf1236d6bd12f81ddc91543b437f30dc8ce1893d3787980a2"
+file = "mods/flightenchant-1.4.0.jar"
+hash = "0a373aeab95c3b2692f62811f46a48bc236227ee6de4ed6d4fc4ada617f8f47a"
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
@@ -565,8 +565,8 @@ file = "mods/particleraintweaks-1.3.0.jar"
 hash = "cf7cff9ccf2f7d8b380bdc77f89e508ec756433d04a2d5ec29a183c6596873de"
 
 [[files]]
-file = "mods/pathenchanter-0.3.1.jar"
-hash = "3046e67fd107375b322d83b94dc2d11368796ebad2bdfe3aa71e914b6eb58f74"
+file = "mods/pathenchanter-0.3.3.jar"
+hash = "a1dd3f8b887b913e21052344ec90416b5eaf1a09a6b4091bc9e687f8ce1a0037"
 
 [[files]]
 file = "mods/pausestasis-1.0.1.jar"
@@ -622,8 +622,8 @@ hash = "86aa6a4624794a0e6b17643ad01f90d09265a674fed72253cc3c4705e806773b"
 metafile = true
 
 [[files]]
-file = "mods/threemeals-1.0.0.jar"
-hash = "b5e4d3b28ede5ccf2ec8b5515070e78be2f9cc6fa402f488252b662f76323121"
+file = "mods/threemeals-1.1.0.jar"
+hash = "4fb21248ad716b26917445c566569ff74553ed4ffea921d6517b5c3469032bfc"
 
 [[files]]
 file = "mods/todolist.pw.toml"
