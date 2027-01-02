@@ -81,7 +81,7 @@ preserve = true
 
 [[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json"
-hash = "023fa7f2a8138c569e204e7850157c9bdfc7d1f761c9a2be27857fb37afa79ff"
+hash = "81f50be6bd60e2aa9c7629aa749453ea95e2a8698b4071bae5dcb3eedd9021c4"
 preserve = true
 
 [[files]]
@@ -470,8 +470,8 @@ hash = "b384568b33964bebad8956e28064c1475cedea52bdd2fdc5171e82788fee47b2"
 metafile = true
 
 [[files]]
-file = "mods/ilikevanillatweaks-1.40.1.jar"
-hash = "911588c83dddb0fec69c7c7bc83b835a6023789539e1c356da637feef925e50a"
+file = "mods/ilikevanillatweaks-1.41.0.jar"
+hash = "d9a2f41e7640a6599331641ffa96ecb65e3b3259cc0c03cc82ebca6efe4a023a"
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
