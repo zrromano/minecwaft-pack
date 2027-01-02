@@ -538,8 +538,8 @@ hash = "8e73205797f09ad7acfc1f7f6a0583e5e91f35c15d96ebe9ba9752afc9d8aac3"
 metafile = true
 
 [[files]]
-file = "mods/modguide-1.1.2.jar"
-hash = "b075de7f08ace26f1f649564b821ac7974cf252b8c554e0c78267384123b88db"
+file = "mods/modguide-1.1.4.jar"
+hash = "713b9aad6e2b4ff29e3e7ed9fec7a269c85a10e9b30221e04fb5931f62c78b93"
 
 [[files]]
 file = "mods/nanite-library.pw.toml"

@@ -1,11 +1,11 @@
 name = "Minecwaft"
-version = "e90210cc"
+version = "b167a008"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e90210cc2c4c6f19332973df70f759f42755de891c9a2eeae76b892b7aab123c"
+hash = "b167a008bc4fbf9d35966b94f2f35e520265579b21e953491b4d03f5c16344f5"
 
 [versions]
 minecraft = "26.4"
