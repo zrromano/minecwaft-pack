@@ -613,8 +613,8 @@ file = "mods/soundphysicstweaks-2.10.0.jar"
 hash = "5580f1bf2218e4d498374de22683e623ee510a42ddfc410202487f60bc4d2ca5"
 
 [[files]]
-file = "mods/stargazer-1.2.0.jar"
-hash = "58256c501b61bb48ed319c832f8a6f190347e2d79c4368a1b0b343d3cdee15e9"
+file = "mods/stargazer-1.3.0.jar"
+hash = "6696addcf2e6965885eee91f21adc7b02b6d58cdc9ce9ac335bddb94071eaa71"
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
